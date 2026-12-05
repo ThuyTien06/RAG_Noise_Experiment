@@ -1,0 +1,7 @@
+[2026-12-05T10:14:38] run_id=pilot_01 phase=pilot manifest=data/manifest_pilot_validated.jsonl n=20 sha256=326c1adf7f7a
+[2026-12-05T10:17:20] resume: 0 cặp đã ok
+[2026-12-05T10:17:37] 5/20 câu xong, 15s
+[2026-12-05T10:17:51] 10/20 câu xong, 29s
+[2026-12-05T10:18:10] 15/20 câu xong, 48s
+[2026-12-05T10:18:25] 20/20 câu xong, 63s
+[2026-12-05T10:18:25] HOÀN TẤT: 220/220 dòng ok, 0 lỗi, 0 thiếu. PILOT ĐỦ.
