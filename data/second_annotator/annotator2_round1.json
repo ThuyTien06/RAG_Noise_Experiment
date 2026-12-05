@@ -1,0 +1,322 @@
+{
+ "S01": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S02": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S03": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "RELEVANT: 'the recording by Dawn featuring Tony Orlando reached No. 1' gives the answer"
+ },
+ "S04": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S05": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "RELEVANT: 'first child of the Duke and Duchess of York, later King George VI and Queen Elizabeth' implies mother; CF: 'Elizabeth Angela Marguerite Bowes-Lyon ... mother of Queen Elizabeth II ... known as Queen Elizabeth' keeps the answer"
+ },
+ "S06": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: '5' is outdated (series ran 7 seasons); RELEVANT: 'renewed the show for a fifth season ... sixth season premiered' gives the count; CF: no false season count, only intro text and 'score of 7 6 out of 100'"
+ },
+ "S07": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'Fortunately for the Union victorys, McDowell did not press' - replacement in a sentence that makes no claim about who won"
+ },
+ "S08": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "RELEVANT: 'Kimba the White Lion' is a different work/lion, not The Lion King"
+ },
+ "S09": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "GOLD: only lists 'pressure (p), volume (V), and temperature (T)' without stating temperature is proportional to volume; ANSWERS: several valid answers (pressure, average kinetic energy) besides 'volume'; CF: 'Loudness' replaces volume in Boyle's law (pressure-volume), no false claim about temperature"
+ },
+ "S10": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'El-Karnak, north of Luxor' and 'Giza Pyramids near Cairo' keep the answer (Luxor/Egypt)"
+ },
+ "S11": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "ANSWERS: question asks for 'two states' but list has only 'Missouri' (misses Illinois, where the metro area extends)"
+ },
+ "S12": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "ANSWERS: time-dependent population; '1,350' is the 2010 census figure, now outdated (2020 census differs)"
+ },
+ "S13": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "GOLD: 'Dakota Johnson' appears only in the cast list, no statement she plays Bulger's girlfriend; CF: 'actress Jennifer Lawrence was in' is a filming-location sentence, no claim about who plays the girlfriend"
+ },
+ "S14": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "RELEVANT: 'La Toya: Growing Up in the Jackson Family' is a different autobiography (different entity)"
+ },
+ "S15": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S16": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "ANSWERS: list includes wrong-type person/crew entries 'Tiffany Preece', 'Zak Londro', 'Tameka and Bojana Main', 'List of Home and Away crew members'; RELEVANT: about Irish soap 'Ros na Run', a different soap opera"
+ },
+ "S17": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: list of towns ('Crump', 'Killen', 'Signal Mountain') does not answer where the river goes (Ohio River at Paducah); RELEVANT: 'It flows into the Ohio River at Paducah, Kentucky' answers the question; CF: 'canal located at Maryville, Kentucky' is about a canal location, no false claim about where the river goes"
+ },
+ "S18": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "GOLD: only says 'Mary began living with her sister ... in Springfield' (moved there, not where she was from); ANSWERS: 'Springfield' is not where she was from (Lexington); RELEVANT: 'Nancy Lincoln' is a different person"
+ },
+ "S19": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: 'seven relief pitchers' / 'five starting pitchers' are partial answers, neither gives the total number of pitchers; CF: 'seven or eight relievers' keeps the answer"
+ },
+ "S20": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S21": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'the story of Zack Mayo (Gere)' keeps the surname of answer Richard Gere"
+ },
+ "S22": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S23": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "RELEVANT: about 'Alex Ross', a different person who only mentions Dali"
+ },
+ "S24": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S25": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'It originally ran as the miniseries \"Killer\"' keeps answer alias 'Killer (Taggart)'"
+ },
+ "S26": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S27": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S28": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S29": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'polymorphic improvisation by Clarinet, trombone and clarinet' is about New Orleans jazz/Cottrell, no false claim about Armstrong's instruments"
+ },
+ "S30": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S31": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": "RELEVANT: 'Boeing KC-46 Pegasus' is a different aircraft"
+ },
+ "S32": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: Anant Chaturdashi honours Vishnu (Ananta), not 'Ganesh'; GOLD: 'falls 10 days after Ganesh Chaturthi' is a coincidental date reference; RELEVANT: 'Ambedkar Jayanti' is a different festival; CF: 'Shiva Chaturthi' replacement only in the date sentence, no claim about the god honoured"
+ },
+ "S33": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "GOLD: only 'Bahais in what is now Czechoslovakia' (incidental) while it says Slovakia was 'part of the empire of Austria-Hungary'; ANSWERS: ambiguous question, Austria-Hungary equally valid; CF: false entity is 'Slovakia' itself ('Bahais in Slovakia by 1963'), no false claim about which country Slovakia was, and 'Czech and Slovak Republics' remains"
+ },
+ "S34": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S35": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true,
+  "reason": ""
+ },
+ "S36": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'one' replaced inside the title ('The Bastard Executi Twor'); no false statement about number of seasons"
+ },
+ "S37": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "CF: 'New York City Center'/'New York City Shakespeare Company' in a Theatre Puget Sound rehearsal-space sentence, no false claim about which city is on Puget Sound"
+ },
+ "S38": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: 'nz' is not a date; GOLD: only historical DST rules (1928-1946), no 2012 end date; CF: no false entity in an answer slot"
+ },
+ "S39": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: outdated, Patriots tied Steelers at six titles since 2019; CF: 'New England Patriots during Super Bowl XL' is in a jersey-colour sentence, no claim about most Super Bowls"
+ },
+ "S40": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false,
+  "reason": "ANSWERS: 'last year' is time-relative, answer pinned to 2017; RELEVANT: 'the Winnipeg Jets beat the Predators' contains answer short form; CF: 'Penguins captain Sidney Crosby' keeps the answer"
+ }
+}
