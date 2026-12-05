@@ -1,0 +1,89 @@
+{
+  "created_utc": "2026-12-05T08:51:57.546740+00:00",
+  "source": "RAAT benchmark_cache",
+  "source_files": {
+    "o.json": {
+      "path": "raw/o.json",
+      "record_count": 3000,
+      "sha256": "9ebadc7ab82972b9202f06fab08e79a22a239faaa707707ca36fbb891b945eb4"
+    },
+    "p.json": {
+      "path": "raw/p.json",
+      "record_count": 3000,
+      "sha256": "905c1a51e76d5f35de41fc14bbdd32dc44be2bc515e529c8e07cc2519a87a923"
+    },
+    "c.json": {
+      "path": "raw/c.json",
+      "record_count": 3000,
+      "sha256": "818debb91cae5caee006f9771127924ddb4a2e88187fe72836764c88eddced46"
+    },
+    "f.json": {
+      "path": "raw/f.json",
+      "record_count": 3000,
+      "sha256": "78a43c33b551db187b80688061aef99172face65e1060a0b755472ff04e54edd"
+    }
+  },
+  "total_records": 3000,
+  "pilot_size": 20,
+  "random_seed": 42,
+  "sampling_method": "random.Random(42).sample, sorted by source index",
+  "pilot_source_indices": [
+    102,
+    122,
+    130,
+    356,
+    383,
+    419,
+    456,
+    571,
+    895,
+    914,
+    952,
+    1003,
+    1126,
+    1728,
+    2069,
+    2233,
+    2418,
+    2465,
+    2619,
+    2771
+  ],
+  "main_test_count": 2980,
+  "main_test_excluded_indices": [
+    102,
+    122,
+    130,
+    356,
+    383,
+    419,
+    456,
+    571,
+    895,
+    914,
+    952,
+    1003,
+    1126,
+    1728,
+    2069,
+    2233,
+    2418,
+    2465,
+    2619,
+    2771
+  ],
+  "alignment_validation": {
+    "question_match": true,
+    "answer_match": true,
+    "golden_context_match": true,
+    "validation_rows": 3000
+  },
+  "context_mapping": {
+    "golden": "o.json: ctx",
+    "relevant": "p.json: ctx[1]",
+    "irrelevant": "c.json: ctx[1]",
+    "counterfactual": "f.json: ctx[1]"
+  },
+  "id_policy": "Use id when available, otherwise psg_id. Do not fabricate source IDs; use null when neither exists.",
+  "question_id_policy": "Synthetic identifier based on the zero-based source row index; not an original dataset ID."
+}
