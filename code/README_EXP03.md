@@ -1,4 +1,4 @@
-# EXP-03 – Chạy generator và filter (Nam)
+# EXP-03 – Chạy generator và filter
 
 Chạy 11 conditions trên manifest đã validated (EXP-02): B0, B1, N-I/R/C, F-I/R/C, R-I/R/C.
 
