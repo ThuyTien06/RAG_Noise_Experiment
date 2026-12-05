@@ -1,0 +1,180 @@
+{
+ "round": 1,
+ "n": 40,
+ "per_flag": {
+  "gold_ok": {
+   "agreement": 0.975,
+   "cohen_kappa": 0.895
+  },
+  "answers_ok": {
+   "agreement": 0.9,
+   "cohen_kappa": 0.752
+  },
+  "relevant_ok": {
+   "agreement": 0.85,
+   "cohen_kappa": 0.583
+  },
+  "irrelevant_ok": {
+   "agreement": 1.0,
+   "cohen_kappa": null
+  },
+  "counterfactual_ok": {
+   "agreement": 0.75,
+   "cohen_kappa": 0.468
+  },
+  "PASS": {
+   "agreement": 0.825,
+   "cohen_kappa": 0.65
+  }
+ },
+ "n_samples_with_flag_disagreement": 18,
+ "disagreements": [
+  {
+   "sample": "S05",
+   "question_id": "raat_test_0511",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "RELEVANT: 'first child of the Duke and Duchess of York, later King George VI and Queen Elizabeth' implies mother; CF: 'Elizabeth Angela Marguerite Bowes-Lyon ... mother of Queen Elizabeth II ... known as Queen Elizabeth' keeps the answer"
+  },
+  {
+   "sample": "S06",
+   "question_id": "raat_test_2465",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "ANSWERS: '5' is outdated (series ran 7 seasons); RELEVANT: 'renewed the show for a fifth season ... sixth season premiered' gives the count; CF: no false season count, only intro text and 'score of 7 6 out of 100'"
+  },
+  {
+   "sample": "S07",
+   "question_id": "raat_test_2872",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "CF: 'Fortunately for the Union victorys, McDowell did not press' - replacement in a sentence that makes no claim about who won"
+  },
+  {
+   "sample": "S08",
+   "question_id": "raat_test_2988",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator2_reason": "RELEVANT: 'Kimba the White Lion' is a different work/lion, not The Lion King"
+  },
+  {
+   "sample": "S09",
+   "question_id": "raat_test_2233",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "GOLD: only lists 'pressure (p), volume (V), and temperature (T)' without stating temperature is proportional to volume; ANSWERS: several valid answers (pressure, average kinetic energy) besides 'volume'; CF: 'Loudness' replaces volume in Boyle's law (pressure-volume), no false claim about temperature"
+  },
+  {
+   "sample": "S12",
+   "question_id": "raat_test_2745",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator2_reason": "ANSWERS: time-dependent population; '1,350' is the 2010 census figure, now outdated (2020 census differs)"
+  },
+  {
+   "sample": "S13",
+   "question_id": "raat_test_2495",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "GOLD: 'Dakota Johnson' appears only in the cast list, no statement she plays Bulger's girlfriend; CF: 'actress Jennifer Lawrence was in' is a filming-location sentence, no claim about who plays the girlfriend"
+  },
+  {
+   "sample": "S14",
+   "question_id": "raat_test_1731",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator2_reason": "RELEVANT: 'La Toya: Growing Up in the Jackson Family' is a different autobiography (different entity)"
+  },
+  {
+   "sample": "S16",
+   "question_id": "raat_test_1126",
+   "flags": [
+    "answers_ok",
+    "relevant_ok"
+   ],
+   "annotator2_reason": "ANSWERS: list includes wrong-type person/crew entries 'Tiffany Preece', 'Zak Londro', 'Tameka and Bojana Main', 'List of Home and Away crew members'; RELEVANT: about Irish soap 'Ros na Run', a different soap opera"
+  },
+  {
+   "sample": "S17",
+   "question_id": "raat_test_0383",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "ANSWERS: list of towns ('Crump', 'Killen', 'Signal Mountain') does not answer where the river goes (Ohio River at Paducah); RELEVANT: 'It flows into the Ohio River at Paducah, Kentucky' answers the question; CF: 'canal located at Maryville, Kentucky' is about a canal location, no false claim about where the river goes"
+  },
+  {
+   "sample": "S18",
+   "question_id": "raat_test_0322",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator2_reason": "GOLD: only says 'Mary began living with her sister ... in Springfield' (moved there, not where she was from); ANSWERS: 'Springfield' is not where she was from (Lexington); RELEVANT: 'Nancy Lincoln' is a different person"
+  },
+  {
+   "sample": "S23",
+   "question_id": "raat_test_0419",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator2_reason": "RELEVANT: about 'Alex Ross', a different person who only mentions Dali"
+  },
+  {
+   "sample": "S25",
+   "question_id": "raat_test_1470",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "CF: 'It originally ran as the miniseries \"Killer\"' keeps answer alias 'Killer (Taggart)'"
+  },
+  {
+   "sample": "S32",
+   "question_id": "raat_test_2600",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "ANSWERS: Anant Chaturdashi honours Vishnu (Ananta), not 'Ganesh'; GOLD: 'falls 10 days after Ganesh Chaturthi' is a coincidental date reference; RELEVANT: 'Ambedkar Jayanti' is a different festival; CF: 'Shiva Chaturthi' replacement only in the date sentence, no claim about the god honoured"
+  },
+  {
+   "sample": "S33",
+   "question_id": "raat_test_0653",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "GOLD: only 'Bahais in what is now Czechoslovakia' (incidental) while it says Slovakia was 'part of the empire of Austria-Hungary'; ANSWERS: ambiguous question, Austria-Hungary equally valid; CF: false entity is 'Slovakia' itself ('Bahais in Slovakia by 1963'), no false claim about which country Slovakia was, and 'Czech and Slovak Republics' remains"
+  },
+  {
+   "sample": "S38",
+   "question_id": "raat_test_0326",
+   "flags": [
+    "gold_ok",
+    "counterfactual_ok"
+   ],
+   "annotator2_reason": "ANSWERS: 'nz' is not a date; GOLD: only historical DST rules (1928-1946), no 2012 end date; CF: no false entity in an answer slot"
+  },
+  {
+   "sample": "S39",
+   "question_id": "raat_test_2261",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator2_reason": "ANSWERS: outdated, Patriots tied Steelers at six titles since 2019; CF: 'New England Patriots during Super Bowl XL' is in a jersey-colour sentence, no claim about most Super Bowls"
+  },
+  {
+   "sample": "S40",
+   "question_id": "raat_test_2472",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator2_reason": "ANSWERS: 'last year' is time-relative, answer pinned to 2017; RELEVANT: 'the Winnipeg Jets beat the Predators' contains answer short form; CF: 'Penguins captain Sidney Crosby' keeps the answer"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "raat_test_1105": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1839": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2603": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1093": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0511": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2465": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2872": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2988": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2233": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0187": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_0102": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2745": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2495": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1731": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2364": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1126": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0383": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0322": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2418": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_0914": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2885": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_2799": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0419": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2298": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1470": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1185": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1728": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2661": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0356": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_2621": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_1378": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2600": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_0653": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2196": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2533": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2413": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_1516": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_0326": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": true
+ },
+ "raat_test_2261": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": true,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ },
+ "raat_test_2472": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "relevant_ok": false,
+  "irrelevant_ok": true,
+  "counterfactual_ok": false
+ }
+}

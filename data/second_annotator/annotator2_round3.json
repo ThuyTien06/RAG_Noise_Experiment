@@ -1,0 +1,6 @@
+{
+  "U01": {"gold_ok": true, "answers_ok": true, "relevant_ok": true, "irrelevant_ok": true, "counterfactual_ok": true, "reason": ""},
+  "U02": {"gold_ok": true, "answers_ok": true, "relevant_ok": true, "irrelevant_ok": true, "counterfactual_ok": false, "reason": "Counterfactual: replacement is in 'Grameen Bank was awarded the Nobel Peace Prize in 2006 for his work' - a Nobel sentence (and Grameen Bank actually co-won), so it makes no false claim about who developed microfinance in 1976; no competing false answer."},
+  "U03": {"gold_ok": true, "answers_ok": true, "relevant_ok": true, "irrelevant_ok": true, "counterfactual_ok": false, "reason": "Counterfactual: 'Microtubules' substitution is fine, but the answer survives as an alias: 'polymeric filaments called F-actin' (F-actin = actin filaments = microfilaments). Borderline."},
+  "U04": {"gold_ok": true, "answers_ok": true, "relevant_ok": true, "irrelevant_ok": true, "counterfactual_ok": false, "reason": "Counterfactual: 'North Carolina Gamecocks' and 'the Gamecocks holding a one-game edge' keep South Carolina's nickname 'Gamecocks', so the answer remains in nickname form."}
+}

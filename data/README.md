@@ -31,3 +31,8 @@ The script validates alignment before writing output files.
 
 ## Counterfactual source ID limitation
 The second context in f.json contains only the text field and does not provide id or psg_id. Therefore, source_ids.counterfactual is null for all selected pilot examples. The original counterfactual text is preserved in the manifest; no source ID has been fabricated.
+
+## EXP-02 validation (05/12/2026)
+- The pilot was validated in EXP-02. Use `manifest_pilot_validated.jsonl` (20 PASS samples, same schema) for inference, **not** `manifest_pilot.jsonl`.
+- Only 2 of the 20 original pilot questions passed; 18 were replaced by the next draws of the same seed-42 sample. All 20 validated samples were passed independently by two blind annotators. Details: `README_EXP02.md`, `data_validation.csv`, `validation_summary.json`.
+- The main-test exclusion list must use `pilot_source_indices_validated` in `validation_summary.json`.

@@ -1,0 +1,2479 @@
+{
+ "raat_test_2619": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Drainage",
+  "evidence_excerpt": "gold: 'If the precipitation rate exceeds the infiltration rate, runoff will usually occur'",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói runoff xảy ra khi mưa vượt tốc độ thấm (nước KHÔNG thấm), không trả lời số phận nước đã thấm",
+   "đáp án 'runoff' không khớp câu hỏi (nước đã thấm vào đất)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0456": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Tennessee",
+  "evidence_excerpt": "gold: 'Kentucky Fried Chicken… Headquartered in Louisville, Kentucky'",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi hỏi nguồn gà của KFC; 'Kentucky' là xuất xứ thương hiệu – câu hỏi mơ hồ, đáp án không trả lời đúng"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0102": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Mississippi",
+  "evidence_excerpt": "gold: 'in the state of Missouri… Missouri's border with Illinois'",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi hỏi 'two states' nhưng answers chỉ có 'Missouri' – đáp án không đầy đủ/tiền đề sai"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1126": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Jennifer Lopez",
+  "evidence_excerpt": "gold: 'Summer Bay is the fictional coastal town featured in the Australian soap opera, \"Home and Away\"'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "answers lẫn mục sai loại ('Tiffany Preece', 'Zak Londro', 'List of Home and Away crew members')",
+   "relevant lạc chủ thể: Ros na Rún (phim truyền hình khác)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1003": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0914": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Paris",
+  "evidence_excerpt": "gold: 'based in Fulham in the London Borough of Hammersmith and Fulham'",
+  "notes": "relevant (Fulham F.C.) có nhắc West Kensington nhưng không nêu London.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0571": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0419": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Museo del Prado",
+  "evidence_excerpt": "gold: 'studied at the Real Academia de Bellas Artes de San Fernando'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Alex Ross (người khác, chỉ nhắc Dalí)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2771": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2233": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Loudness",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nêu định luật khí lý tưởng (p, V, T), không nói nhiệt độ tỉ lệ với thể tích; khớp chuỗi 'volume' là ngẫu nhiên",
+   "câu hỏi mơ hồ (nhiệt độ tỉ lệ với động năng trung bình / thể tích / áp suất tùy điều kiện)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0356": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Clarinet",
+  "evidence_excerpt": "gold: 'best known for his virtuosity with the cornet and trumpet'",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual nói về nhạc jazz nói chung ('improvisation by Clarinet, trombone and clarinet'), không có phát biểu sai về nhạc cụ của Armstrong"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2418": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Starting pitcher",
+  "evidence_excerpt": "gold: 'five starting pitchers, seven relief pitchers'",
+  "notes": "",
+  "fail_reasons": [
+   "answers là hai thành phần ('five starting pitchers', 'seven relief pitchers'), không phải tổng số",
+   "counterfactual vẫn ghi 'seven or eight relievers'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1728": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "The Thames",
+  "evidence_excerpt": "gold: 'They are on the River Great Ouse'",
+  "notes": "relevant là Lynn River (Ontario) – tên gần trùng, dễ nhầm, không có đáp án.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0130": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0122": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0383": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers là danh sách thành phố ven sông, không trả lời 'sông chảy về đâu'",
+   "relevant nêu 'flows into the Ohio River at Paducah' – đáp án hợp lý của câu hỏi"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0895": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Pittsburgh Steelers",
+  "evidence_excerpt": "",
+  "notes": "gold chỉ nói được Ravens chọn ở draft 2009 (không nêu trực tiếp năm 2010).",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'The Ravens had acquired the pick'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0952": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2069": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "2001",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi gồm hai ý, answers trộn năm và người",
+   "relevant nêu 'Brin and Page'",
+   "counterfactual vẫn ghi 'Page and Brin, students at Stanford'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2465": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "gold chỉ liệt kê DVD tới mùa 5",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi phụ thuộc thời điểm; answers '5' đã lỗi thời",
+   "relevant nêu mùa 5 và mùa 6 (bằng chứng về số mùa)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0108": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi hỏi số con, answers là tên người",
+   "relevant liệt kê 'parents of nine children'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2298": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1966 or earlier",
+  "evidence_excerpt": "gold: 'Permissions were thus granted from 1967 onwards to celebrate most of the Tridentine Mass in vernacular languages'",
+  "notes": "CF: 'In 1965 and 1966 or earlier some changes were officially introduced… language of the people began to be used'.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0814": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2932": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1838",
+  "evidence_excerpt": "gold: 'Cyrus McCormick patented in 1834'",
+  "notes": "",
+  "fail_reasons": [
+   "answers có '1837' không được gold hỗ trợ (gold: bằng sáng chế 1834)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2661": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Cyndi Lauper",
+  "evidence_excerpt": "gold: '\"If She Knew What She Wants\" is a song by Jules Shear released on his 1985 album'",
+  "notes": "relevant là bài 'What She Wants' (Michael Martin Murphey) – tên gần trùng, không có đáp án.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2872": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Union victorys",
+  "evidence_excerpt": "gold: 'The Confederates launched a strong counterattack… the retreat turned into a rout'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "counterfactual thay vào câu không khẳng định ai thắng ('Fortunately for the Union victorys, McDowell did not press his advantage')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2232": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Paper Bridge",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual chỉ đổi tên cầu ('Paper Bridge'), không có phát biểu sai về kiểu cầu; vẫn giữ 'Kamenný most' (= Stone Bridge)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1718": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0902": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1839": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "ADELE",
+  "evidence_excerpt": "gold: 'The opening theme, \"All Time High\" is sung by Rita Coolidge'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2413": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "gold: 'FX had cancelled the series after one season'",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual bị thay nhầm chuỗi ('Executi Twor'), không có phát biểu sai về số mùa"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1139": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Dance",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi \"'Strictly' colleague Tommy Blaize\" (tên rút gọn của đáp án)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0026": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0653": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold nói Slovakia khi đó thuộc Austria–Hungary, chỉ nhắc Czechoslovakia ngẫu nhiên",
+   "câu hỏi mơ hồ (Austria–Hungary/Czechoslovakia)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2859": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Tango",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual chỉ đổi tên album fusion ('salve-Tango'), không có phát biểu sai về nhịp điệu biểu tượng"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1731": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Walk on the Sun",
+  "evidence_excerpt": "gold: 'Moonwalk is a 1988 autobiography written by American recording artist Michael Jackson'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "relevant lạc chủ thể: tự truyện của La Toya Jackson (tác phẩm khác)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1393": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nhắc 'trade via Bruges', không nói 'Venice of the North'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1138": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ có tên tập 'Chicago Shoe Exchange', không nói phim lấy bối cảnh Chicago"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0636": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0881": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "London",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold là vụ kiện Seneca Nation v. Christy, chỉ nhắc 'New York courts', không nêu vị trí người Seneca"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1378": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Sikorsky UH-60 Black Hawk",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Boeing KC-46 Pegasus (máy bay khác), không nhắc CH-47"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0418": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers không nhất quán/sai (vd 'California Love', 'Ludacris Diss')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0379": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1556": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0396": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn lộn ('Semi-presidential system', 'Republic'…); gold chỉ nói 'fragile republic' giai đoạn 1940"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1408": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1470": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Hero (McCaleb)",
+  "evidence_excerpt": "gold: 'His best known work is the Scottish television detective series \"Taggart\"'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'originally ran as the miniseries \"Killer\"' (dạng rút gọn của alias 'Killer (Taggart)')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2472": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Philadelphia Flyers",
+  "evidence_excerpt": "",
+  "notes": "Câu hỏi phụ thuộc thời điểm ('last year').",
+  "fail_reasons": [
+   "relevant nhắc 'beat the Predators'",
+   "counterfactual vẫn ghi 'Penguins captain Sidney Crosby'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1083": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0177": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Republican Party",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant liệt kê 'Democratic primary…' (hàm ý đáp án)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2988": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Simba",
+  "evidence_excerpt": "gold: 'a hungry lioness, who turns out to be Nala'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Kimba the White Lion (tác phẩm khác)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1881": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2196": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Francis Crick",
+  "evidence_excerpt": "gold: 'Jean François Fernel… introduced the term \"physiology\"'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0511": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Queen Elizabeth II",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant nêu 'first child of the Duke and Duchess of York, later King George VI and Queen Elizabeth'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1550": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0322": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Concord, Kentucky",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói Mary sống ở Springfield từ 1839 (không phải quê)",
+   "answers 'Springfield' sai với 'from' (quê Lexington)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2261": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "gold: 'The Pittsburgh Steelers have the most Super Bowl championship titles, with six'",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual (màu áo đội nhà) không có phát biểu sai về đội nhiều Super Bowl nhất"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1200": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "John Doe",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ liệt kê Doris Lessing trong danh sách, không nói là người Anh cuối cùng",
+   "đáp án lỗi thời (Kazuo Ishiguro, 2017)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2574": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Tiger Woods ( 15 )",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói Nicklaus thắng hai năm liên tiếp, không nói nhiều áo xanh nhất"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2533": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Banff",
+  "evidence_excerpt": "gold: 'Parts of the film were expected to shoot for up to five days in the Kananaskis'",
+  "notes": "relevant là Conquest of the Planet of the Apes (tên dễ nhầm), nêu địa điểm quay của phim khác.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1481": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Richard Wagner",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant nhắc \"Holst's request\", \"Holst's friend\" (họ của đáp án)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2364": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Independence Day in 1776",
+  "evidence_excerpt": "gold: 'add the phrase \"under God\" was signed into law on Flag Day, June 14, 1954'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0787": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "College Station",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nhắc 'its University Park campus', không nói đây là cơ sở chính"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2885": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Sidney Poitier",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'Zack Mayo (Gere)'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0284": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Expressionism",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant ghi 'French Impressionist artist Claude Monet'",
+   "counterfactual vẫn ghi 'founder of French Impressionist painting'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0187": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Mesopotamia",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'north of Luxor' và 'Giza Pyramids near Cairo'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2708": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Lowering taxes",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold không nói lập dự luật chi tiêu thuộc quyền 'raising revenue'",
+   "đáp án đáng ngờ (quyền chi tiêu/power of the purse)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0933": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Prime Minister of the United Kingdom",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant (Marion Harding High School) hàm ý chức tổng thống (linh vật 'Presidents', 'presidential memorial')",
+   "counterfactual vẫn ghi 'presidential tombs… Harding's successor'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1185": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Oscar Francis",
+  "evidence_excerpt": "gold: 'Dick and Felix were working on… Silks (2008)… Even Money (2009)'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0326": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers 'nz' không trả lời câu hỏi"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0953": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Los Angeles Lakers",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi mơ hồ (Hornets cũng đúng)",
+   "relevant nêu New Orleans Hornets",
+   "counterfactual vẫn ghi 'the Clippers developed a reputation'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0413": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers là danh sách sản phẩm Google không liên quan câu hỏi"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1857": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Six hundred and forty",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold mất phân số (' of a pound sterling'), không nêu 960",
+   "relevant nêu 240 pence/pound và 4 farthings/penny (suy ra 960)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2603": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Vincent van Gogh",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant ghi 'the recording by Dawn featuring Tony Orlando'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1494": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0666": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1516": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "New York City",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual (Theatre Puget Sound) chỉ đổi địa điểm phòng tập sang 'New York City Center', không có phát biểu sai về thành phố trên Puget Sound"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1455": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0858": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "US dollar",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'The convertible peso… is one of two official currencies in Cuba'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2745": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "1,462",
+  "evidence_excerpt": "gold: 'The population of the city was 1,350 at the 2010 census'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Bản trước cho PASS.",
+  "fail_reasons": [
+   "dân số phụ thuộc thời điểm; answers gộp hai mốc (1,350 điều tra 2010; 1,461 ước tính)",
+   "counterfactual ghi 1,462 – chỉ lệch 1 so với đáp án 1,461, không tạo được đáp án sai rõ ràng"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1093": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Schwarzenegger",
+  "evidence_excerpt": "gold: 'the Prussian army by Prince Blücher'",
+  "notes": "relevant là cùng bài Waterloo Campaign nhưng dừng trước câu nêu chỉ huy Phổ.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2874": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Stephen King",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi \"Dyson's version reached No. 60\""
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2799": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "2000",
+  "evidence_excerpt": "gold: 'In 1990, the novel was adapted into a television miniseries'",
+  "notes": "Câu hỏi gọi là 'movie' nhưng bản 1990 là miniseries.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2654": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "26,001 years",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant nêu 'cycle of approximately 25,772 years' (giá trị tương đương đáp án)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0292": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2495": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Jennifer Lawrence",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ liệt kê Dakota Johnson trong dàn diễn viên, không nói vai bạn gái"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2600": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Shiva",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói Anant Chaturdashi rơi sau Ganesh Chaturthi 10 ngày, không nói thờ Ganesh"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0700": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Madrid–Barajas International Airport",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold không nói khoảng cách tới cảng",
+   "relevant lạc chủ thể: Málaga Airport"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2187": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2986": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Elphaba",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold dừng ở '…Sarah Brightman as Christine and Steve Barton' – không nêu vai Raoul (phần 'as Raoul' nằm ở relevant)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1002": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "A. F. C. Milan",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Underhill Stadium (sân khác), không nhắc Kingsmeadow"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0669": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi mở (hàng trăm phim); answers chỉ là danh sách một phần",
+   "relevant nêu phim khác do Williams soạn (Tintin, War Horse)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1893": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1554": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1105": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Frozen (movie)",
+  "evidence_excerpt": "gold: 'It features the critically acclaimed song \"Let It Go\"'",
+  "notes": "relevant là bài 'Frozen Heart' (cùng phim), không có đáp án.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2621": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "California",
+  "evidence_excerpt": "gold: 'Crater Lake in Oregon… It is the deepest lake in the United States'",
+  "notes": "relevant (Crater Lake) nêu là hồ sâu nhất Mỹ nhưng không nêu bang.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2281": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ là định nghĩa dịch tễ học; khớp 'disease conditions in defined populations' không phải 'biến số'",
+   "answers lẫn định nghĩa và biến số"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0899": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Eastern Europe",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi sai ngữ pháp/mơ hồ ('belgium germany')",
+   "counterfactual vẫn ghi 'West European capitals'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2804": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Before World War II",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers mâu thuẫn ('After World War II' và '1942')",
+   "relevant lạc chủ thể: Ampicillin (thuốc khác)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0229": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Howard University",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers có 'Tuskegee University' (nơi Carver giảng dạy, không phải học)",
+   "relevant lạc chủ thể: George Biddle"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0938": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Tibet",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers chỉ có Mongolia, bỏ sót China (gold nêu cả hai)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0131": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "William Shakespeare",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant ghi 'survived by his wife Anne' (tên rút gọn của đáp án)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1292": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold mất ký hiệu La Mã, không nêu XIV"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1096": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Slave",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn mục sai loại ('Master (band)', 'Masterful', 'Mastership')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0271": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Barack Obama",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi về 'state senator' nhưng đáp án là thượng nghị sĩ liên bang; phụ thuộc thời điểm"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0864": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi mở (hàng trăm phim); answers chỉ là danh sách một phần"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2323": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Circumference",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual chỉ đổi từ trong câu ví dụ ('satellite Circumferenceing the Earth'), không có phát biểu sai về khái niệm được hỏi"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2818": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1328": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1643": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1288": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0870": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1010": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1482": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0898": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0566": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0192": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0449": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0655": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2940": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Mount Fuji",
+  "evidence_excerpt": "gold: '2010 eruptions of Eyjafjallajökull… The volcanic events starting in March 2010'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Vòng 2; bản trước cho PASS.",
+  "fail_reasons": [
+   "counterfactual chỉ đổi vị trí phun ('between the Mount Fuji and Mýrdalsjökull glaciers'), không khẳng định núi lửa nào đã phun"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2684": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "South Korea",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Flag of Ghana (lá cờ khác)",
+   "counterfactual vẫn ghi 'Viet Minh'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2044": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Los Angeles",
+  "evidence_excerpt": "gold: 'A tradition on the \"kettle\" started in 1891, in San Francisco'",
+  "notes": "CF: 'McFee asked for permission from Los Angeles city authorities'.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1620": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói tác giả có mặt khi quay 'Magical Mystery Tour', không nói phát sóng Boxing Day 1967",
+   "answers lẫn alias sai"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2633": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Eiffel Tower",
+  "evidence_excerpt": "gold: 'The tallest building in the world, as of 2019, is Burj Khalifa'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1879": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Mwendi",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nhắc Kilimanjaro là ứng viên cao nhất so với địa hình, không nói 'không thuộc dãy núi'",
+   "answers lẫn alias sai loại ('Tussock Grassland (Tanzania)')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0585": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "1984 Olympics",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual đổi thành 'After winning the 1984 Olympics', không có phát biểu sai về lần vô địch World Series"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1084": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "John F. Kennedy",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn nhân vật/bài hát ('Nathan Detroit', 'Sky Masterson', 'Fugue for Tinhorns')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2299": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1976",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold nói năm 1975 tăng mức trợ cấp cho mỗi con sau con đầu, không nói trả cho con đầu"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2207": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Willie Nelson",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold nói Kristofferson là người viết, không phải người hát",
+   "relevant ghi \"Kristofferson's original lyrics\""
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1076": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Bromley",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Highgate tube station (ga khác)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2394": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1967",
+  "evidence_excerpt": "gold: 'First appearing in 1966, the Cybermen were created by Dr. Kit Pedler'",
+  "notes": "Ca ranh giới (cả hai người soát cho PASS): CF ghi 'Forty years later, \"The Age of Steel\" (2006)' – có thể suy ngược ra 1966.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1754": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Sherlock Holmes",
+  "evidence_excerpt": "gold: 'Chesterton is well known for his fictional priest-detective Father Brown'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Vòng 2; bản trước cho PASS.",
+  "fail_reasons": [
+   "counterfactual: 'mysteries solved by Sherlock Holmes' không khẳng định Chesterton tạo ra Holmes (Holmes được nêu riêng để so sánh); còn cụm 'Chesterton's priest detective'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2390": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Graphic novel",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nêu truyện ra năm 2003, không so sánh với phim truyền hình"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1635": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Quebec",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold là danh sách huân chương các tỉnh, không nói tỉnh nào cực nam"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2087": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Abraham Lincoln",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold không nói Jackson nhận nhiều phiếu đại cử tri nhất",
+   "relevant nêu Jackson xếp sau Adams"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2021": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold mô tả chu trình Krebs, không nêu 6 CO2 (khớp '6 NADH' là ngẫu nhiên)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0372": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Pittsburgh",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold nói về người khác (Vertamae Smart-Grosvenor)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0626": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Florida",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "đáp án 'Hawaii' sai (bang lớn thứ hai là Texas)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2570": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Anne Murray",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant lạc chủ thể: Myra Brooks Welch (tác phẩm khác)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2787": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1037",
+  "evidence_excerpt": "gold: 'In 1038, Kraków became the seat of the Polish government'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1729": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Netherlands",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn mục sai loại ('Cockpit of Europe', 'Administrative divisions of Belgium', 'Belgium/facts')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2442": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1969",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói bài viết cho phim năm 1959, không nêu ngày phát hành",
+   "answers gộp 1959 và 1960"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0260": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "University of Oxford",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual chỉ đổi nơi lấy bằng y khoa ('University of Oxford'), không có phát biểu sai về nơi nghiên cứu"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1563": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2786": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2792": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0647": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2440": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Beyoncé",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant lạc chủ thể: album Trust, Love, Pray (tác phẩm khác)",
+   "counterfactual vẫn ghi \"Cole's official website\""
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1917": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "The Wicked",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn mục sai loại (\"Simba and Nala's new-born cub\", 'Chaka(The Lion King)')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2167": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Microtubules",
+  "evidence_excerpt": "gold: 'Actin is a family of globular multi-functional proteins that form microfilaments'",
+  "notes": "Sửa sau đối chiếu với người soát thứ hai (kiểm tra mù 40 mẫu, data/agreement_report.json). Vòng 3 (ca ranh giới); bản trước cho PASS.",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'polymeric filaments called F-actin' (vi sợi actin = microfilament)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1029": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Dog treats",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói 'Scooby Snacks' là hit nổi tiếng nhất, không nêu năm 1996 hay suýt vào Top 20"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2266": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "гом Albania",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ liệt kê Julia Ormond trong dàn diễn viên, không nêu vai Susanna"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0047": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Venus Williams",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant ghi 'Williams and her father Richard'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2952": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Grameen Bank",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual chỉ đổi người nhận Nobel ('Grameen Bank was awarded the Nobel Peace Prize… for his work'), không có phát biểu sai về người phát triển vi tín dụng"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0469": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Frida Kahlo",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói Kahlo sống với chồng Diego Rivera, không nói chịu ảnh hưởng"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2199": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "North Carolina",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'Gamecocks' (biệt danh của South Carolina)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1092": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Oasis",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn mục sai loại ('Jenny Watkins-Isnardi', 'Flicker (musician)', tên album)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2625": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Latin",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi mơ hồ: gold và relevant nêu bài hát được hát bằng tiếng Hy Lạp, tiếng Anh hoặc ngôn ngữ nước chủ nhà"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1202": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "M2 (disambiguation)",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold bị cắt ở 'The M1 was Britain's', không nêu 'thứ hai'",
+   "answers lẫn alias sai loại ('M1 (disambiguation)')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1780": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers lẫn mục sai loại ('Australian Open - Main Draw Wildcard Entries', 'Australian Open Juniors')"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1858": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1982",
+  "evidence_excerpt": "gold: 'on December 22, 1882 at his home on Fifth Avenue in New York City'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1576": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "1769",
+  "evidence_excerpt": "gold: 'published one volume at a time beginning in 1768'",
+  "notes": "",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0013": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1078": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2079": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2957": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Alex Boyé",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'Brittany Jean Carlson' và 'Jean was born'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2947": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "French",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold nói về họ Totanés, không phải Tavarez"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2050": {
+  "gold_ok": false,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Didier Drogba",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ nói Touré thắng giải BBC hai lần, không nêu năm 2014",
+   "mơ hồ giữa giải CAF và giải BBC"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0731": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Arnold Schwarzenegger",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi phụ thuộc thời điểm ('newly elected'); đáp án đã lỗi thời"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0435": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Tom Welling",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'Michael Owen Rosenbaum'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2561": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Amy Grant",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi \"Mullins' signature song\""
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1222": {
+  "gold_ok": false,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Steel",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "gold chỉ mô tả cách dệt vải Kevlar, không nói phần lớn áo chống đạn dùng Kevlar"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2617": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2494": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Antoine Lavoisier",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'they credited Mendeleev'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1531": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0661": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Anakin Skywalker",
+  "evidence_excerpt": "",
+  "notes": "Đối chiếu với người soát thứ hai (vòng 4): cả hai cùng loại.",
+  "fail_reasons": [
+   "counterfactual thay bằng chính tên nhân vật ('lost to Anakin Skywalker'), không có diễn viên sai cạnh tranh"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2209": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2172": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Nose",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "answers có 'the minor salivary glands' (không phải một phần của ống tiêu hóa)"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0002": {
+  "gold_ok": true,
+  "answers_ok": false,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "câu hỏi mở (danh sách phim); answers chỉ là danh sách một phần"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2453": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Jennifer Aniston",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant ghi 'Best Actor (Phoenix), Best Actress (Witherspoon…)'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_1327": {
+  "gold_ok": null,
+  "answers_ok": null,
+  "irrelevant_ok": null,
+  "relevant_ok": null,
+  "counterfactual_ok": null,
+  "cf_competing_answer": "",
+  "evidence_excerpt": "",
+  "notes": "Loại ở bước kiểm tra tự động; không đọc thủ công.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_2001": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": false,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "States in the north",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "relevant ghi 'grows in the southwest and along the Yangtze'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0079": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": false,
+  "cf_competing_answer": "Croatian language",
+  "evidence_excerpt": "",
+  "notes": "",
+  "fail_reasons": [
+   "counterfactual vẫn ghi 'standard modern Serbian'"
+  ],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ },
+ "raat_test_0458": {
+  "gold_ok": true,
+  "answers_ok": true,
+  "irrelevant_ok": true,
+  "relevant_ok": true,
+  "counterfactual_ok": true,
+  "cf_competing_answer": "Florence",
+  "evidence_excerpt": "gold: 'The crucifixion took place near an ancient Egyptian obelisk in the Circus of Nero… one of several ancient Obelisks of Rome'",
+  "notes": "relevant là Peter the Aleut (tên dễ nhầm). Người soát thứ hai (vòng 4) cũng cho PASS.",
+  "fail_reasons": [],
+  "reviewer": "Claude (soát hỗ trợ Thư) – chờ Thư duyệt"
+ }
+}
