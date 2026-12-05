@@ -1,0 +1,18 @@
+{
+  "run_id": "pilot_01",
+  "phase": "pilot",
+  "n_questions": 20,
+  "n_conditions": 11,
+  "n_expected_rows": 220,
+  "n_rows": 220,
+  "n_status_ok": 220,
+  "n_status_not_ok": 0,
+  "duplicates": [],
+  "missing": [],
+  "extra_not_in_manifest": [],
+  "manifest_sha256_actual": "4116bb1e72da8da79b323059829584cf97d6ecc3a55f2250141bbf9649d451a5",
+  "manifest_sha256_actual_lf": "326c1adf7f7a9c930ca85bcf225a5118d84d9e869ba68bd9c1f0b11b49223ca2",
+  "manifest_sha256_in_run_config": "326c1adf7f7a9c930ca85bcf225a5118d84d9e869ba68bd9c1f0b11b49223ca2",
+  "manifest_hash_match": true,
+  "complete": true
+}

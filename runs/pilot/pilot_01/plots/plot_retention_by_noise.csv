@@ -1,0 +1,7 @@
+phase,run_id,condition_id,n_expected,n_valid,n_failed,em_pct,f1_pct,gold_retention_pct,mean_latency_s,median_latency_s,mean_generation_latency_s,mean_filter_latency_s,mean_input_tokens,median_input_tokens,mean_output_tokens,median_output_tokens,noise_type,method
+pilot,pilot_01,F-I,20,20,0,75.0,77.5,100.0,0.3056,0.2592,0.2853,0.0203,213.1,210.5,5.4,5.0,irrelevant,similarity filter
+pilot,pilot_01,F-R,20,20,0,65.0,66.43,65.0,0.3459,0.2629,0.3342,0.0117,211.7,208.0,6.4,5.0,relevant,similarity filter
+pilot,pilot_01,F-C,20,20,0,50.0,53.0,70.0,0.2916,0.2627,0.2804,0.0113,213.1,209.5,5.5,5.0,counterfactual,similarity filter
+pilot,pilot_01,R-I,20,20,0,40.0,42.0,40.0,0.2363,0.2352,0.2363,0.0,210.3,209.5,4.55,5.0,irrelevant,random keep
+pilot,pilot_01,R-R,20,20,0,40.0,42.0,40.0,0.2956,0.2462,0.2956,0.0,208.7,206.5,6.05,5.0,relevant,random keep
+pilot,pilot_01,R-C,20,20,0,35.0,38.0,40.0,0.2438,0.2451,0.2438,0.0,214.0,208.5,4.75,5.0,counterfactual,random keep

@@ -1,0 +1,19 @@
+phase,run_id,comparison,noise_type,minuend,subtrahend,metric,n_paired,n_expected,mean_minuend,mean_subtrahend,delta,ci95_low,ci95_high,n_better,n_worse,n_tie,bootstrap,status
+pilot,pilot_01,delta_noise,irrelevant,B1,N-I,em_pct_points,20,20,75.0,75.0,0.0,-15.0,15.0,1,1,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_noise,irrelevant,B1,N-I,f1_pct_points,20,20,77.5,77.5,0.0,-15.0,15.0,1,1,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_noise,relevant,B1,N-R,em_pct_points,20,20,75.0,65.0,10.0,0.0,25.0,2,0,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_noise,relevant,B1,N-R,f1_pct_points,20,20,77.5,65.0,12.5,0.0,27.5,3,0,17,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_noise,counterfactual,B1,N-C,em_pct_points,20,20,75.0,55.0,20.0,5.0,40.0,4,0,16,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_noise,counterfactual,B1,N-C,f1_pct_points,20,20,77.5,58.0,19.5,4.0,39.5,4,1,15,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_filter,irrelevant,F-I,N-I,em_pct_points,20,20,75.0,75.0,0.0,-15.0,15.0,1,1,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_filter,irrelevant,F-I,N-I,f1_pct_points,20,20,77.5,77.5,0.0,-15.0,15.0,1,1,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_filter,relevant,F-R,N-R,em_pct_points,20,20,65.0,65.0,0.0,-15.0,15.0,1,1,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_filter,relevant,F-R,N-R,f1_pct_points,20,20,66.43,65.0,1.43,-10.71,15.0,1,1,18,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_filter,counterfactual,F-C,N-C,em_pct_points,20,20,50.0,55.0,-5.0,-25.0,15.0,2,3,15,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_filter,counterfactual,F-C,N-C,f1_pct_points,20,20,53.0,58.0,-5.0,-25.0,15.0,2,3,15,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_random,irrelevant,F-I,R-I,em_pct_points,20,20,75.0,40.0,35.0,15.0,55.0,7,0,13,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_random,irrelevant,F-I,R-I,f1_pct_points,20,20,77.5,42.0,35.5,16.0,56.0,8,0,12,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_random,relevant,F-R,R-R,em_pct_points,20,20,65.0,40.0,25.0,0.0,50.0,6,1,13,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_random,relevant,F-R,R-R,f1_pct_points,20,20,66.43,42.0,24.43,3.86,46.0,6,1,13,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_random,counterfactual,F-C,R-C,em_pct_points,20,20,50.0,35.0,15.0,-5.0,35.0,4,1,15,"paired, 10000 resamples, seed 42",ok
+pilot,pilot_01,delta_random,counterfactual,F-C,R-C,f1_pct_points,20,20,53.0,38.0,15.0,-5.0,35.0,4,1,15,"paired, 10000 resamples, seed 42",ok

@@ -1,0 +1,11 @@
+﻿question_id,condition_id,references,raw_output,normalized_answer,em,f1,manual_em,manual_f1,note
+raat_test_2364,B0,"[""Flag Day in 1954"", ""1954"", ""on Flag Day in 1954""]",1954,1954,1.0,1.0,1,1.0,"Trùng reference ""1954"""
+raat_test_2394,F-I,"[""in 1966"", ""1966""]",1966,1966,1.0,1.0,1,1.0,"Trùng reference ""1966"""
+raat_test_1858,F-I,"[""1882"", ""one thousand, eight hundred and eighty-two""]",1882,1882,1.0,1.0,1,1.0,"Trùng reference ""1882"""
+raat_test_2633,N-C,"[""Burj Khalifa"", ""Burj Khalifa in Dubai""]",Burj Khalifa,burj khalifa,1.0,1.0,1,1.0,"Trùng reference ""Burj Khalifa"""
+raat_test_0914,N-C,"[""London""]",Fulham,fulham,0.0,0.0,0,0.0,"Fulham khác London, không có từ chung"
+raat_test_2196,F-I,"[""Jean Fernel""]",Jean Fernel,jean fernel,1.0,1.0,1,1.0,"Trùng reference ""Jean Fernel"""
+raat_test_2621,F-C,"[""Oregon""]",Crater Lake,crater lake,0.0,0.0,0,0.0,"Crater Lake khác Oregon, không có từ chung"
+raat_test_2799,B0,"[""1990""]",1987,1987,0.0,0.0,0,0.0,1987 khác 1990
+raat_test_1728,R-R,"[""The Great Ouse"", ""The River Great Ouse"", ""Great Ouse"", ""Bedfordshire Ouse"", ""River Great Ouse""]",Lynn River,lynn river,0.0,0.4,0,0.4,"Sau khi bỏ ""the"": ""river great ouse"" vs ""lynn river"": trùng ""river"", P=1/2, R=1/3, F1=0.4"
+raat_test_2364,R-C,"[""Flag Day in 1954"", ""1954"", ""on Flag Day in 1954""]",On Independence Day in 1776.,on independence day in 1776,0.0,0.6,0,0.6,"""on independence day in 1776"" vs ""on flag day in 1954"": trùng on/day/in, P=R=3/5, F1=0.6 (đáp án sai nhưng F1>0 do từ chức năng)"
