@@ -1,0 +1,7 @@
+phase,run_id,comparison,noise_type,minuend,subtrahend,metric,n_paired,n_expected,mean_minuend,mean_subtrahend,delta,ci95_low,ci95_high,n_better,n_worse,n_tie,bootstrap,status
+main,full_01,delta_noise,irrelevant,B1,N-I,em_pct_points,3000,3000,54.57,53.53,1.03,-0.03,2.1,149,118,2733,"paired, 10000 resamples, seed 42",ok
+main,full_01,delta_noise,irrelevant,B1,N-I,f1_pct_points,3000,3000,66.54,65.83,0.71,-0.2,1.63,270,245,2485,"paired, 10000 resamples, seed 42",ok
+main,full_01,delta_noise,relevant,B1,N-R,em_pct_points,3000,3000,54.57,49.6,4.97,3.77,6.2,254,105,2641,"paired, 10000 resamples, seed 42",ok
+main,full_01,delta_noise,relevant,B1,N-R,f1_pct_points,3000,3000,66.54,61.3,5.24,4.17,6.34,454,223,2323,"paired, 10000 resamples, seed 42",ok
+main,full_01,delta_noise,counterfactual,B1,N-C,em_pct_points,3000,3000,54.57,45.63,8.93,7.47,10.4,395,127,2478,"paired, 10000 resamples, seed 42",ok
+main,full_01,delta_noise,counterfactual,B1,N-C,f1_pct_points,3000,3000,66.54,58.74,7.8,6.49,9.08,588,285,2127,"paired, 10000 resamples, seed 42",ok

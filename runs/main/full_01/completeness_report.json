@@ -1,0 +1,18 @@
+{
+  "run_id": "full_01",
+  "phase": "main",
+  "n_questions": 3000,
+  "n_conditions": 11,
+  "n_expected_rows": 33000,
+  "n_rows": 33000,
+  "n_status_ok": 33000,
+  "n_status_not_ok": 0,
+  "duplicates": [],
+  "missing": [],
+  "extra_not_in_manifest": [],
+  "manifest_sha256_actual": "66a95d10401afe790819444f93dda1ae01d6034f0d8e820504b508c171d3d658",
+  "manifest_sha256_actual_lf": "abfe83cf666cc03beb3fccf3c1b84948fb4d9f6dbfcbd349f23e0f99609cd017",
+  "manifest_sha256_in_run_config": "abfe83cf666cc03beb3fccf3c1b84948fb4d9f6dbfcbd349f23e0f99609cd017",
+  "manifest_hash_match": true,
+  "complete": true
+}

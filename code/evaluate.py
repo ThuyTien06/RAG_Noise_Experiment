@@ -13,6 +13,7 @@ Chạy từ thư mục gốc dự án:
 import argparse
 import hashlib
 import json
+import random
 import re
 import string
 import sys
@@ -74,6 +75,17 @@ def load_manifest(path: Path) -> pd.DataFrame:
     if df.question_id.duplicated().any():
         raise SystemExit("Manifest có question_id trùng.")
     return df
+
+
+def apply_shard(manifest: pd.DataFrame, shard) -> pd.DataFrame:
+    """run_config.json ghi shard=[start, end] khi chạy một đoạn manifest (run_experiment --start/--end).
+    Chỉ đối chiếu với đúng đoạn đó, không phải cả manifest."""
+    if not shard:
+        return manifest
+    start, end = shard
+    if not start and end is None:
+        return manifest
+    return manifest.iloc[(start or 0):end].reset_index(drop=True)
 
 
 def load_raw(path: Path) -> pd.DataFrame:
@@ -239,6 +251,25 @@ def build_comparisons(scored, n_questions, run_id, phase):
 # error_analysis.csv: chọn ID cố định theo quy tắc (không theo số liệu tổng hợp);
 # nhãn lỗi + giải thích do người phân tích điền tay.
 # --------------------------------------------------------------------------- #
+def write_protected(df, path: Path, label_cols, **to_csv_kw):
+    """Ghi df vào path. Nếu path đã tồn tại và người dùng đã điền tay ở label_cols,
+    KHÔNG ghi đè: ghi sang <tên>.auto.csv và báo. Tránh mất nhãn/đối chiếu thủ công khi chạy lại."""
+    path = Path(path)
+    if path.exists():
+        try:
+            old = pd.read_csv(path, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+            filled = any(c in old.columns and (old[c].str.strip() != "").any() for c in label_cols)
+        except Exception:
+            filled = True
+        if filled:
+            alt = path.with_name(path.stem + ".auto" + path.suffix)
+            df.to_csv(alt, index=False, **to_csv_kw)
+            print(f"[giữ nguyên] {path.name} đã có phần điền tay -> bản tự sinh ghi vào {alt.name}")
+            return alt
+    df.to_csv(path, index=False, **to_csv_kw)
+    return path
+
+
 def _passages(row):
     try:
         roles = json.loads(row["context_roles"]) if row["context_roles"] else []
@@ -253,7 +284,18 @@ def _excerpt(t, n=300):
     return t if len(t) <= n else t[:n] + "…"
 
 
-def build_error_analysis(scored, raw, manifest, max_rows=10):
+def _gold_window(golden, refs, n=150):
+    text = " ".join(str(golden.get("text", "") if isinstance(golden, dict) else golden).split())
+    low = text.lower()
+    for r in sorted((str(x) for x in refs), key=len, reverse=True):
+        i = low.find(r.lower())
+        if r and i >= 0:
+            a, b = max(0, i - n), min(len(text), i + len(r) + n)
+            return ("…" if a > 0 else "") + text[a:b] + ("…" if b < len(text) else "")
+    return text[:300] + ("…" if len(text) > 300 else "")
+
+
+def build_error_analysis(scored, raw, manifest, max_rows=10, sampling="first", seed=42):
     sc = scored.set_index(["question_id", "condition_id"])
     rw = raw.set_index(["question_id", "condition_id"])
     refs = dict(zip(manifest.question_id, manifest.answers))
@@ -281,31 +323,63 @@ def build_error_analysis(scored, raw, manifest, max_rows=10):
                     if r is not None and r.status == "ok" and r.gold_retained is False:
                         cands.append((kind, q, cmp_c, f"N-{k}"))
 
-    # xen kẽ hai loại để cân bằng, bỏ trùng (question, condition so sánh)
-    by_kind = {k: [c for c in cands if c[0] == k] for k in ["clean_right_noisy_wrong", "filter_lost_gold"]}
-    picked, seen = [], set()
-    i = 0
-    while len(picked) < max_rows and (by_kind["clean_right_noisy_wrong"] or by_kind["filter_lost_gold"]):
-        kind = ["clean_right_noisy_wrong", "filter_lost_gold"][i % 2]
-        i += 1
-        lst = by_kind[kind]
-        while lst:
-            c = lst.pop(0)
-            if (c[1], c[2]) not in seen:
-                seen.add((c[1], c[2])); picked.append(c); break
+    kinds = ["clean_right_noisy_wrong", "filter_lost_gold"]
+    by_kind = {k: [c for c in cands if c[0] == k] for k in kinds}
+    man_idx = manifest.set_index("question_id")
+    block_of = {q: int(man_idx.loc[q, "source_index"]) // 1000 if "source_index" in man_idx.columns else 0
+                for q in qids}
+
+    if sampling == "first":
+        # (pilot) xen kẽ hai loại, lấy theo thứ tự ID, bỏ trùng (question, condition so sánh)
+        picked, seen = [], set()
+        i = 0
+        while len(picked) < max_rows and (by_kind[kinds[0]] or by_kind[kinds[1]]):
+            kind = kinds[i % 2]
+            i += 1
+            lst = by_kind[kind]
+            while lst:
+                c = lst.pop(0)
+                if (c[1], c[2]) not in seen:
+                    seen.add((c[1], c[2])); picked.append(c); break
+    else:
+        # (full) ngẫu nhiên có seed cố định, chia đều theo khối 1000 câu (source_index // 1000),
+        # mỗi loại lỗi một nửa số ca, mỗi câu hỏi chỉ xuất hiện một lần. Không dựa vào kết quả tổng hợp.
+        rng = random.Random(seed)
+        picked, seen_q = [], set()
+        quota = {kinds[0]: (max_rows + 1) // 2, kinds[1]: max_rows // 2}
+        for ki, kind in enumerate(kinds):
+            blocks = sorted({block_of[c[1]] for c in by_kind[kind]})
+            per = {b: [c for c in by_kind[kind] if block_of[c[1]] == b] for b in blocks}
+            for b in blocks:
+                rng.shuffle(per[b])
+            rot = ki % len(blocks) if blocks else 0
+            order = blocks[rot:] + blocks[:rot]
+            n = 0
+            while n < quota[kind] and any(per[b] for b in blocks):
+                for b in order:
+                    if n >= quota[kind]:
+                        break
+                    while per[b]:
+                        c = per[b].pop()
+                        if c[1] not in seen_q:
+                            seen_q.add(c[1]); picked.append(c); n += 1
+                            break
 
     rows = []
     for kind, q, cmp_c, other_c in picked:
         cmp_raw = rw.loc[(q, cmp_c)]
         roles, texts = _passages(cmp_raw)
         gold = " | ".join(_excerpt(t) for r, t in zip(roles, texts) if r == "gold")
+        if not gold:                       # F-x đã bỏ gold: lấy gold từ manifest, cắt quanh đáp án
+            gold = _gold_window(man_idx.loc[q, "golden"], refs[q])
         noise = " | ".join(f"[{r}] {_excerpt(t)}" for r, t in zip(roles, texts) if r != "gold")
         # 3 output: clean (B1), noisy (N-x), filter (F-x)
         k = cmp_c.split("-")[1]
         out = lambda c: get(q, c)
         rows.append({
             "question_id": q,
-            "question": manifest.set_index("question_id").loc[q, "question"],
+            "block": block_of[q],
+            "question": man_idx.loc[q, "question"],
             "references": json.dumps(refs[q], ensure_ascii=False),
             "selection_reason": kind,
             "condition_compared": f"B1 vs {cmp_c}" if kind == "clean_right_noisy_wrong" else f"B1 vs {cmp_c} (vs N-{k})",
@@ -320,7 +394,9 @@ def build_error_analysis(scored, raw, manifest, max_rows=10):
             "gold_retained_filter": out(f"F-{k}").gold_retained,
             "error_label": "",          # ĐIỀN TAY: tin đáp án sai / không dùng gold / sai định dạng / thiếu evidence / khác
             "explanation": "",          # ĐIỀN TAY: dẫn chứng từ passage + output
-            "limitation": "Pilot n nhỏ; nhãn lỗi gán thủ công, không suy luận nhân quả.",
+            "limitation": ("Mẫu nhỏ chọn theo quy tắc cố định; nhãn lỗi gán thủ công, không suy luận nhân quả."
+                           if sampling == "first" else
+                           f"Mẫu ngẫu nhiên có seed={seed}, chia đều theo khối; không đại diện tỷ lệ lỗi chung; nhãn gán thủ công."),
         })
     return pd.DataFrame(rows)
 
@@ -403,6 +479,10 @@ def main():
     ap.add_argument("--manifest", required=True)
     ap.add_argument("--allow-partial", action="store_true",
                     help="vẫn xuất file khi chưa đủ 220 dòng (đánh dấu partial)")
+    ap.add_argument("--error-sampling", choices=["first", "stratified"], default="first",
+                    help="first: 10 ca đầu theo ID (pilot, giữ nguyên hành vi cũ); "
+                         "stratified: ngẫu nhiên có seed, chia đều theo khối (dùng cho Full)")
+    ap.add_argument("--seed", type=int, default=42)
     a = ap.parse_args()
 
     run_dir, manifest_path = Path(a.run_dir), Path(a.manifest)
@@ -411,6 +491,9 @@ def main():
     conditions = cfg.get("conditions", CONDITIONS)
 
     manifest = load_manifest(manifest_path)
+    manifest = apply_shard(manifest, cfg.get("shard"))
+    if cfg.get("n_questions") and len(manifest) != cfg["n_questions"]:
+        sys.exit(f"Số câu sau khi cắt shard ({len(manifest)}) khác n_questions trong run_config ({cfg['n_questions']}).")
     raw = load_raw(run_dir / "raw_predictions.csv")
     rep = check_completeness(raw, manifest, conditions, cfg, manifest_path)
     (run_dir / "completeness_report.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False),
@@ -429,14 +512,15 @@ def main():
     summary.to_csv(run_dir / "summary.csv", index=False)
     comps = build_comparisons(scored, n_q, run_id, phase)
     comps.to_csv(run_dir / "comparisons.csv", index=False)
-    err = build_error_analysis(scored, raw, manifest)
-    err.to_csv(run_dir / "error_analysis.csv", index=False, encoding="utf-8-sig")
+    err = build_error_analysis(scored, raw, manifest, sampling=a.error_sampling, seed=a.seed)
+    write_protected(err, run_dir / "error_analysis.csv", ["error_label", "explanation"], encoding="utf-8-sig")
 
     # 10 mẫu để kiểm tra thủ công (seed 42, cố định)
     ok = scored[scored.status == "ok"]
-    ok.sample(n=min(10, len(ok)), random_state=42)[
+    mc = ok.sample(n=min(10, len(ok)), random_state=42)[
         ["question_id", "condition_id", "references", "raw_output", "normalized_answer", "em", "f1"]
-    ].assign(manual_em="", manual_f1="", note="").to_csv(run_dir / "manual_check_sample.csv", index=False)
+    ].assign(manual_em="", manual_f1="", note="")
+    write_protected(mc, run_dir / "manual_check_sample.csv", ["manual_em", "manual_f1", "note"])
 
     # Bảng khớp sheet Experiment_Results
     res = summary[["condition_id", "n_valid", "em_pct", "f1_pct", "gold_retention_pct", "mean_latency_s"]].copy()
