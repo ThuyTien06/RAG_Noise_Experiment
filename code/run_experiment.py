@@ -141,6 +141,9 @@ def main():
     ap.add_argument("--expected-n", type=int, default=20)
     ap.add_argument("--retries", type=int, default=2)
     ap.add_argument("--warmup", type=int, default=3)
+    ap.add_argument("--start", type=int, default=0, help="chạy từ câu thứ start (0-based) của manifest, để chia shard")
+    ap.add_argument("--end", type=int, default=None, help="đến hết câu end-1 (mặc định: hết manifest)")
+    ap.add_argument("--flush-every", type=int, default=100, help="ghi lại raw_predictions.csv sau mỗi N câu")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
@@ -155,6 +158,9 @@ def main():
         print(line); log.write(line + "\n"); log.flush()
 
     manifest = load_manifest(a.manifest, a.expected_n)
+    if a.start or a.end is not None:
+        manifest = manifest[a.start:a.end]
+        a.expected_n = None
     mhash = sha256_file(a.manifest)
     L(f"run_id={run_id} phase={a.phase} manifest={a.manifest} n={len(manifest)} sha256={mhash[:12]}")
 
@@ -170,7 +176,7 @@ def main():
                         sentence_transformers=sentence_transformers.__version__)
         gpu = torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"
     cfg = dict(run_id=run_id, phase=a.phase, manifest_path=a.manifest, manifest_sha256=mhash,
-               n_questions=len(manifest), conditions=CONDITIONS, seed=a.seed,
+               n_questions=len(manifest), shard=[a.start, a.end], conditions=CONDITIONS, seed=a.seed,
                model_id=gen.name, model_revision=a.model_revision,
                encoder_id=enc.name, encoder_revision=a.encoder_revision,
                system_prompt=SYSTEM_PROMPT, user_prompt_template=build_user_prompt("{question}", ["{passage_i}"]),
@@ -224,6 +230,22 @@ def main():
         done[(qid, cond)] = row
 
     t_start = time.time()
+    def write_outputs():
+        rows = [done[(r["question_id"], c)] for r in manifest for c in CONDITIONS if (r["question_id"], c) in done]
+        with open(os.path.join(out, "raw_predictions.csv"), "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=CSV_FIELDS); w.writeheader()
+            for r in rows:
+                r = dict(r)
+                for k in ("context_roles", "context_passages", "similarity_scores"):
+                    r[k] = json.dumps(r[k], ensure_ascii=False)
+                w.writerow({k: r.get(k) for k in CSV_FIELDS})
+        fails = [r for r in rows if r["status"] != "ok"]
+        if fails:
+            with open(os.path.join(out, "failure_log.csv"), "w", newline="", encoding="utf-8") as f:
+                w = csv.writer(f); w.writerow(["question_id", "condition_id", "error_message"])
+                for r in fails: w.writerow([r["question_id"], r["condition_id"], r["error_message"]])
+        return rows, fails
+
     for i, r in enumerate(manifest, 1):
         qid, q = r["question_id"], r["question"]
         gold = as_text(r["golden"])
@@ -259,27 +281,17 @@ def main():
                     gold_ret=(roles[rand_idx] == "gold"))
         if i % 5 == 0 or i == len(manifest):
             L(f"{i}/{len(manifest)} câu xong, {time.time()-t_start:.0f}s")
+        if i % a.flush_every == 0:
+            write_outputs()
     jf.close()
 
-    # ---- ghi CSV (dòng mới nhất mỗi cặp) + failure log ----
-    rows = [done[(r["question_id"], c)] for r in manifest for c in CONDITIONS if (r["question_id"], c) in done]
-    with open(os.path.join(out, "raw_predictions.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=CSV_FIELDS); w.writeheader()
-        for r in rows:
-            r = dict(r)
-            for k in ("context_roles", "context_passages", "similarity_scores"):
-                r[k] = json.dumps(r[k], ensure_ascii=False)
-            w.writerow({k: r.get(k) for k in CSV_FIELDS})
-    fails = [r for r in rows if r["status"] != "ok"]
-    if fails:
-        with open(os.path.join(out, "failure_log.csv"), "w", newline="", encoding="utf-8") as f:
-            w = csv.writer(f); w.writerow(["question_id", "condition_id", "error_message"])
-            for r in fails: w.writerow([r["question_id"], r["condition_id"], r["error_message"]])
+    jf.close()
+    rows, fails = write_outputs()
 
     expected = len(manifest) * len(CONDITIONS)
     n_ok = sum(r["status"] == "ok" for r in rows)
     L(f"HOÀN TẤT: {n_ok}/{expected} dòng ok, {len(fails)} lỗi, {expected-len(rows)} thiếu. "
-      + ("PILOT ĐỦ." if n_ok == expected else "CHƯA ĐẠT (partial) - xem failure_log.csv, chạy lại cùng --run-id để retry."))
+      + ("ĐỦ (đạt)." if n_ok == expected else "CHƯA ĐẠT (partial) - xem failure_log.csv, chạy lại cùng --run-id để retry."))
     sys.exit(0 if n_ok == expected else 1)
 
 
