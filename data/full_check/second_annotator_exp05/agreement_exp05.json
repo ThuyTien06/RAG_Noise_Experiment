@@ -1,0 +1,1168 @@
+{
+ "n": 80,
+ "note": "80 câu đọc tay chưa có người 2; nhãn người 1 lấy từ data_validation.csv (không sửa)",
+ "per_flag": {
+  "gold_ok": {
+   "agreement": 0.925,
+   "cohen_kappa": 0.846,
+   "annotator1_true": 50,
+   "annotator2_true": 44
+  },
+  "answers_ok": {
+   "agreement": 0.8,
+   "cohen_kappa": 0.606,
+   "annotator1_true": 46,
+   "annotator2_true": 36
+  },
+  "relevant_ok": {
+   "agreement": 0.812,
+   "cohen_kappa": 0.603,
+   "annotator1_true": 58,
+   "annotator2_true": 45
+  },
+  "irrelevant_ok": {
+   "agreement": 1.0,
+   "cohen_kappa": null,
+   "annotator1_true": 80,
+   "annotator2_true": 80
+  },
+  "counterfactual_ok": {
+   "agreement": 0.562,
+   "cohen_kappa": 0.261,
+   "annotator1_true": 61,
+   "annotator2_true": 26
+  },
+  "PASS": {
+   "agreement": 1.0,
+   "cohen_kappa": null,
+   "annotator1_true": 0,
+   "annotator2_true": 0
+  }
+ },
+ "n_samples_with_flag_disagreement": 50,
+ "pass_disagreements": [],
+ "disagreements": [
+  {
+   "sample": "A01",
+   "question_id": "raat_test_0229",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Tuskegee is where Carver worked, not studied; relevant is about a different person (George Biddle); counterfactual swap is in a museum-location sentence and Tuskegee survives."
+  },
+  {
+   "sample": "A02",
+   "question_id": "raat_test_1292",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold never gives XIV (only '14th century' coincidence); answers include wrong-type 'fourteen'/'14'; counterfactual swap is about centuries, not the numeral."
+  },
+  {
+   "sample": "A04",
+   "question_id": "raat_test_2574",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold does not say who has the most jackets; counterfactual is garbled and keeps 'Jack'."
+  },
+  {
+   "sample": "A05",
+   "question_id": "raat_test_2708",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "'Raising revenue' is a doubtful answer for appropriations (spending power) and gold does not support it; relevant quotes the revenue clause; counterfactual keeps 'Revenue Clause'."
+  },
+  {
+   "sample": "A06",
+   "question_id": "raat_test_1393",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold mentions Bruges only coincidentally; answer list misses Amsterdam and has junk aliases; counterfactual swap is about trade decline, not the nickname."
+  },
+  {
+   "sample": "A07",
+   "question_id": "raat_test_0700",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold says nothing about the port; relevant is a different airport (Malaga); counterfactual keeps 'El Prat' and is not about proximity to the port."
+  },
+  {
+   "sample": "A13",
+   "question_id": "raat_test_0938",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answers miss China; counterfactual swap is a garbled 'Tibetn' in a vegetation sentence, not the location fact."
+  },
+  {
+   "sample": "A14",
+   "question_id": "raat_test_0456",
+   "flags": [
+    "gold_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "'Kentucky' misreads the question (chicken supply source); gold only matches by HQ location; counterfactual swaps the founding place, not the chicken source."
+  },
+  {
+   "sample": "A15",
+   "question_id": "raat_test_1635",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold only mentions 'Order of Ontario' coincidentally; answers have junk (Climate of Ontario, Ontarian, Ontairo); counterfactual swap is about an award, not southernmost."
+  },
+  {
+   "sample": "A16",
+   "question_id": "raat_test_0469",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold names Rivera only as husband, not influence; counterfactual swaps the husband with Kahlo herself, not an influence claim."
+  },
+  {
+   "sample": "A17",
+   "question_id": "raat_test_2266",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold lists Ormond in the cast but not as Susanna; counterfactual puts garbled text in the cast list without stating the role."
+  },
+  {
+   "sample": "A18",
+   "question_id": "raat_test_0953",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Ambiguous question (Paul played for several teams); counterfactual keeps 'the Clippers'."
+  },
+  {
+   "sample": "A19",
+   "question_id": "raat_test_1202",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold is cut off before saying M1 was second; answers have junk aliases; relevant is a different motorway (M32); counterfactual is garbled and about a different planned motorway."
+  },
+  {
+   "sample": "A20",
+   "question_id": "raat_test_2087",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold never says Jackson had the most votes; relevant contains Jackson; counterfactual swap is in a candidate list, not the most-votes fact."
+  },
+  {
+   "sample": "A21",
+   "question_id": "raat_test_0669",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answer list misses obvious films (Star Wars, Jaws); relevant names other correct films; counterfactual keeps several correct films."
+  },
+  {
+   "sample": "A22",
+   "question_id": "raat_test_1002",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2_reason": "Answers have junk (List of managers, Dons Trust) and are outdated; relevant is a different club and stadium (Barnet)."
+  },
+  {
+   "sample": "A25",
+   "question_id": "raat_test_1222",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2_reason": "Gold shows Kevlar is used but not that it is most common; answers have junk forms (Keflar, Kevlar(r))."
+  },
+  {
+   "sample": "A26",
+   "question_id": "raat_test_0271",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answer is outdated and ambiguous (state vs US senator); relevant is about Tennessee; counterfactual keeps 'McCain'."
+  },
+  {
+   "sample": "A28",
+   "question_id": "raat_test_2172",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "'the minor salivary glands' is wrong-type; counterfactual swap is in a tongue description and 'oral' still implies the mouth."
+  },
+  {
+   "sample": "A29",
+   "question_id": "raat_test_2021",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold never states the CO2 count; counterfactual garbles an ATP number, not CO2."
+  },
+  {
+   "sample": "A31",
+   "question_id": "raat_test_2654",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Relevant gives 25,772 years (approximately the answer); counterfactual 26,001 years is effectively still correct."
+  },
+  {
+   "sample": "A32",
+   "question_id": "raat_test_2390",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold gives the comic's date but not the show's; relevant is generic comics history; counterfactual 'graphic novel' still means comic and 'Image Comics' remains."
+  },
+  {
+   "sample": "A33",
+   "question_id": "raat_test_2050",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold does not give the 2014 winner; counterfactual keeps 'Toure' many times."
+  },
+  {
+   "sample": "A35",
+   "question_id": "raat_test_2561",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Relevant is a different song; counterfactual keeps 'Mullins'."
+  },
+  {
+   "sample": "A36",
+   "question_id": "raat_test_0418",
+   "flags": [
+    "gold_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answers have junk (Ludacris Diss, Freestyle, California Love); gold names no hit; counterfactual is about a different rapper."
+  },
+  {
+   "sample": "A37",
+   "question_id": "raat_test_0895",
+   "flags": [
+    "gold_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold gives only the 2009 draft and lists later teams, not his 2010 team; counterfactual keeps 'The Ravens'."
+  },
+  {
+   "sample": "A38",
+   "question_id": "raat_test_2625",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Counterfactual swaps the poet's nationality, not the anthem's language."
+  },
+  {
+   "sample": "A39",
+   "question_id": "raat_test_0864",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answer list misses obvious films (The Sound of Music); relevant is an unrelated film; counterfactual is a garbled year in a stage/TV sentence."
+  },
+  {
+   "sample": "A40",
+   "question_id": "raat_test_0858",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "The convertible peso is outdated (abolished 2021); counterfactual keeps 'convertible peso'."
+  },
+  {
+   "sample": "B04",
+   "question_id": "raat_test_2874",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answer misses The Main Ingredient/ambiguous song; counterfactual keeps 'Dyson's version'."
+  },
+  {
+   "sample": "B08",
+   "question_id": "raat_test_0787",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold mentions University Park campus but not that it is the main campus; counterfactual swaps are not about the main campus."
+  },
+  {
+   "sample": "B09",
+   "question_id": "raat_test_2232",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Relevant is about a different (Cambridge) bridge; counterfactual swaps the old name not the type and keeps 'Kamenny most' (Stone Bridge)."
+  },
+  {
+   "sample": "B11",
+   "question_id": "raat_test_1857",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold lacks the fraction; relevant gives 240 pence and 4 farthings per penny (computes 960); counterfactual swaps the date not the count."
+  },
+  {
+   "sample": "B12",
+   "question_id": "raat_test_1879",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold does not say Kilimanjaro is the highest freestanding mountain; junk aliases; counterfactual swap is about volcano volume."
+  },
+  {
+   "sample": "B13",
+   "question_id": "raat_test_1076",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Junk area aliases; relevant is about another station (Highgate); counterfactual keeps 'Bromley'."
+  },
+  {
+   "sample": "B14",
+   "question_id": "raat_test_0108",
+   "flags": [
+    "gold_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answers are names not a count; gold only coincidentally names sons; relevant states nine children; counterfactual is about RFK's children."
+  },
+  {
+   "sample": "B16",
+   "question_id": "raat_test_0626",
+   "flags": [
+    "gold_ok",
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Hawaii is wrong (Texas); gold is about homelessness; relevant names Texas; counterfactual off-fact and keeps Honolulu."
+  },
+  {
+   "sample": "B17",
+   "question_id": "raat_test_2281",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answer list includes a wrong-type phrase matched only coincidentally by gold; counterfactual keeps 'tobacco'."
+  },
+  {
+   "sample": "B19",
+   "question_id": "raat_test_1139",
+   "flags": [
+    "answers_ok",
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Junk aliases; relevant is an unrelated Super Dave show; counterfactual keeps 'Strictly'."
+  },
+  {
+   "sample": "B20",
+   "question_id": "raat_test_2069",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Relevant names Brin and Page; counterfactual keeps 'Page and Brin'."
+  },
+  {
+   "sample": "B22",
+   "question_id": "raat_test_0047",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Relevant names father Richard; counterfactual keeps 'Price'."
+  },
+  {
+   "sample": "B23",
+   "question_id": "raat_test_2947",
+   "flags": [
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold is about a different surname (Totanes); relevant is about Tavora; counterfactual is about Castaneda and keeps Spain/Hispanic."
+  },
+  {
+   "sample": "B24",
+   "question_id": "raat_test_0372",
+   "flags": [
+    "answers_ok",
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2_reason": "Philadelphia is birthplace not where she grew up; gold and relevant are about other people."
+  },
+  {
+   "sample": "B25",
+   "question_id": "raat_test_1729",
+   "flags": [
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Junk aliases; counterfactual swap is about the national day, not the anthem's country."
+  },
+  {
+   "sample": "B30",
+   "question_id": "raat_test_1138",
+   "flags": [
+    "answers_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Gold only matches an episode title; junk aliases; counterfactual is about Peggy's high school."
+  },
+  {
+   "sample": "B31",
+   "question_id": "raat_test_0079",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answer is tautological/degenerate; counterfactual keeps 'Serbian'."
+  },
+  {
+   "sample": "B33",
+   "question_id": "raat_test_1620",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2_reason": "Gold only mentions filming, not the Boxing Day broadcast; junk aliases; relevant is about another Beatles work."
+  },
+  {
+   "sample": "B35",
+   "question_id": "raat_test_0413",
+   "flags": [
+    "gold_ok",
+    "relevant_ok",
+    "counterfactual_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": false
+   },
+   "annotator2_reason": "Answers are Google products not Google Now features; gold/relevant about other products; counterfactual keeps Chrome."
+  },
+  {
+   "sample": "B38",
+   "question_id": "raat_test_2299",
+   "flags": [
+    "answers_ok"
+   ],
+   "annotator1": {
+    "gold_ok": false,
+    "answers_ok": true,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": false,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2_reason": "Gold says 1975 rate for children after the first, not first-child payment; answer questionable (paid from 1977)."
+  },
+  {
+   "sample": "B40",
+   "question_id": "raat_test_1917",
+   "flags": [
+    "relevant_ok"
+   ],
+   "annotator1": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": true,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2": {
+    "gold_ok": true,
+    "answers_ok": false,
+    "relevant_ok": false,
+    "irrelevant_ok": true,
+    "counterfactual_ok": true
+   },
+   "annotator2_reason": "Junk aliases (characters, plot); relevant is about another work (Hamlet 1990)."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "population": 80,
+ "sample": 20,
+ "label_defect": 13,
+ "surface_form": 7,
+ "defect_rate": 0.65,
+ "wilson95": [
+  0.4329,
+  0.8188
+ ],
+ "estimated_defects_in_population": [
+  35,
+  66
+ ]
+}

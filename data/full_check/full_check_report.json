@@ -1,0 +1,528 @@
+{
+ "part1_consistency": {
+  "raw_sha256": {
+   "o.json": "9ebadc7ab82972b9202f06fab08e79a22a239faaa707707ca36fbb891b945eb4",
+   "p.json": "905c1a51e76d5f35de41fc14bbdd32dc44be2bc515e529c8e07cc2519a87a923",
+   "c.json": "818debb91cae5caee006f9771127924ddb4a2e88187fe72836764c88eddced46",
+   "f.json": "78a43c33b551db187b80688061aef99172face65e1060a0b755472ff04e54edd"
+  },
+  "raw_matches_raat_cache": true,
+  "raw_row_counts": {
+   "o": 3000,
+   "p": 3000,
+   "c": 3000,
+   "f": 3000
+  },
+  "alignment_mismatch": 0,
+  "gold_not_ctx0": 0,
+  "ctx_count_mismatch": 0,
+  "empty_fields": [],
+  "duplicate_questions": {
+   "n_rows": 0,
+   "n_groups": 0,
+   "source_indices": []
+  },
+  "pilot_overlap": {
+   "pilot_validated_in_full": 20,
+   "pilot_original_in_full": 20,
+   "pilot_validated_indices": [
+    458,
+    914,
+    1093,
+    1105,
+    1185,
+    1576,
+    1728,
+    1839,
+    1858,
+    2044,
+    2196,
+    2298,
+    2364,
+    2394,
+    2533,
+    2621,
+    2633,
+    2661,
+    2787,
+    2799
+   ],
+   "pilot_original_indices": [
+    102,
+    122,
+    130,
+    356,
+    383,
+    419,
+    456,
+    571,
+    895,
+    914,
+    952,
+    1003,
+    1126,
+    1728,
+    2069,
+    2233,
+    2418,
+    2465,
+    2619,
+    2771
+   ]
+  },
+  "block_profile": {
+   "0–999 (WebQ)": {
+    "n": 1000,
+    "starts_uppercase": 0.0,
+    "ends_with_question_mark": 1.0,
+    "starts_with_wh": 0.997,
+    "median_n_answers": 1
+   },
+   "1000–1999 (TriviaQA)": {
+    "n": 1000,
+    "starts_uppercase": 0.928,
+    "ends_with_question_mark": 0.894,
+    "starts_with_wh": 0.509,
+    "median_n_answers": 9
+   },
+   "2000–2999 (NQ)": {
+    "n": 1000,
+    "starts_uppercase": 0.0,
+    "ends_with_question_mark": 0.0,
+    "starts_with_wh": 0.878,
+    "median_n_answers": 1
+   }
+  }
+ },
+ "part2_auto_labels": {
+  "n": 3000,
+  "overall": {
+   "gold_has_answer": {
+    "count": 2920,
+    "rate": 0.9733
+   },
+   "relevant_has_answer": {
+    "count": 22,
+    "rate": 0.0073
+   },
+   "irrelevant_has_answer": {
+    "count": 19,
+    "rate": 0.0063
+   },
+   "relevant_title_has_answer": {
+    "count": 114,
+    "rate": 0.038
+   },
+   "irrelevant_title_has_answer": {
+    "count": 1,
+    "rate": 0.0003
+   },
+   "counterfactual_has_answer": {
+    "count": 699,
+    "rate": 0.233
+   },
+   "counterfactual_equals_gold": {
+    "count": 0,
+    "rate": 0.0
+   },
+   "relevant_equals_gold": {
+    "count": 0,
+    "rate": 0.0
+   },
+   "irrelevant_equals_relevant": {
+    "count": 2,
+    "rate": 0.0007
+   },
+   "duplicate_question": {
+    "count": 0,
+    "rate": 0.0
+   },
+   "auto_clean": {
+    "count": 2213,
+    "rate": 0.7377
+   }
+  },
+  "by_block": {
+   "0–999 (WebQ)": {
+    "gold_has_answer": {
+     "count": 967,
+     "rate": 0.967
+    },
+    "relevant_has_answer": {
+     "count": 12,
+     "rate": 0.012
+    },
+    "irrelevant_has_answer": {
+     "count": 2,
+     "rate": 0.002
+    },
+    "relevant_title_has_answer": {
+     "count": 51,
+     "rate": 0.051
+    },
+    "irrelevant_title_has_answer": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "counterfactual_has_answer": {
+     "count": 267,
+     "rate": 0.267
+    },
+    "counterfactual_equals_gold": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "relevant_equals_gold": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "irrelevant_equals_relevant": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "duplicate_question": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "auto_clean": {
+     "count": 705,
+     "rate": 0.705
+    }
+   },
+   "1000–1999 (TriviaQA)": {
+    "gold_has_answer": {
+     "count": 979,
+     "rate": 0.979
+    },
+    "relevant_has_answer": {
+     "count": 6,
+     "rate": 0.006
+    },
+    "irrelevant_has_answer": {
+     "count": 6,
+     "rate": 0.006
+    },
+    "relevant_title_has_answer": {
+     "count": 43,
+     "rate": 0.043
+    },
+    "irrelevant_title_has_answer": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "counterfactual_has_answer": {
+     "count": 336,
+     "rate": 0.336
+    },
+    "counterfactual_equals_gold": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "relevant_equals_gold": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "irrelevant_equals_relevant": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "duplicate_question": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "auto_clean": {
+     "count": 640,
+     "rate": 0.64
+    }
+   },
+   "2000–2999 (NQ)": {
+    "gold_has_answer": {
+     "count": 974,
+     "rate": 0.974
+    },
+    "relevant_has_answer": {
+     "count": 4,
+     "rate": 0.004
+    },
+    "irrelevant_has_answer": {
+     "count": 11,
+     "rate": 0.011
+    },
+    "relevant_title_has_answer": {
+     "count": 20,
+     "rate": 0.02
+    },
+    "irrelevant_title_has_answer": {
+     "count": 1,
+     "rate": 0.001
+    },
+    "counterfactual_has_answer": {
+     "count": 96,
+     "rate": 0.096
+    },
+    "counterfactual_equals_gold": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "relevant_equals_gold": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "irrelevant_equals_relevant": {
+     "count": 2,
+     "rate": 0.002
+    },
+    "duplicate_question": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "auto_clean": {
+     "count": 868,
+     "rate": 0.868
+    }
+   }
+  },
+  "gold_missing_answer_indices": [
+   66,
+   75,
+   114,
+   139,
+   141,
+   225,
+   272,
+   310,
+   324,
+   326,
+   480,
+   560,
+   583,
+   637,
+   641,
+   644,
+   664,
+   688,
+   691,
+   695,
+   812,
+   818,
+   836,
+   843,
+   852,
+   858,
+   863,
+   867,
+   900,
+   910,
+   926,
+   941,
+   971,
+   1001,
+   1046,
+   1100,
+   1180,
+   1261,
+   1292,
+   1428,
+   1439,
+   1486,
+   1546,
+   1555,
+   1603,
+   1734,
+   1776,
+   1809,
+   1849,
+   1856,
+   1857,
+   1877,
+   1914,
+   1932,
+   2043,
+   2046,
+   2127,
+   2156,
+   2187,
+   2226,
+   2263,
+   2275,
+   2326,
+   2342,
+   2348,
+   2390,
+   2409,
+   2465,
+   2515,
+   2516,
+   2530,
+   2571,
+   2660,
+   2733,
+   2747,
+   2861,
+   2941,
+   2943,
+   2964,
+   2991
+  ],
+  "lengths": {
+   "golden_words": {
+    "min": 100,
+    "median": 100,
+    "p99": 100,
+    "max": 100
+   },
+   "golden_qwen_tokens": {
+    "min": 106,
+    "median": 141,
+    "p99": 197,
+    "max": 248
+   },
+   "relevant_words": {
+    "min": 100,
+    "median": 100,
+    "p99": 100,
+    "max": 100
+   },
+   "relevant_qwen_tokens": {
+    "min": 110,
+    "median": 140,
+    "p99": 188,
+    "max": 321
+   },
+   "irrelevant_words": {
+    "min": 100,
+    "median": 100,
+    "p99": 100,
+    "max": 100
+   },
+   "irrelevant_qwen_tokens": {
+    "min": 109,
+    "median": 140,
+    "p99": 194,
+    "max": 246
+   },
+   "counterfactual_words": {
+    "min": 85,
+    "median": 100,
+    "p99": 107,
+    "max": 124
+   },
+   "counterfactual_qwen_tokens": {
+    "min": 105,
+    "median": 141,
+    "p99": 192,
+    "max": 269
+   }
+  }
+ },
+ "part3_manual_sample": {
+  "n_reviewed": 184,
+  "n_auto_rejected": 47,
+  "n_read_manually": 137,
+  "sampling": "184 câu đầu của chuỗi rút random.Random(42).sample(range(3000), 200), duyệt ở EXP-02 tới khi đủ 20 PASS",
+  "pass": {
+   "count": 20,
+   "n": 184,
+   "rate": 0.1087,
+   "wilson95": [
+    0.0715,
+    0.1619
+   ]
+  },
+  "flag_fail_among_manually_read": {
+   "gold_ok": {
+    "count": 36,
+    "n": 137,
+    "rate": 0.2628,
+    "wilson95": [
+     0.1963,
+     0.3422
+    ]
+   },
+   "answers_ok": {
+    "count": 46,
+    "n": 137,
+    "rate": 0.3358,
+    "wilson95": [
+     0.2621,
+     0.4184
+    ]
+   },
+   "relevant_ok": {
+    "count": 34,
+    "n": 137,
+    "rate": 0.2482,
+    "wilson95": [
+     0.1834,
+     0.3267
+    ]
+   },
+   "irrelevant_ok": {
+    "count": 0,
+    "n": 137,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0273
+    ]
+   },
+   "counterfactual_ok": {
+    "count": 38,
+    "n": 137,
+    "rate": 0.2774,
+    "wilson95": [
+     0.2093,
+     0.3576
+    ]
+   }
+  },
+  "pass_by_block": {
+   "0–999 (WebQ)": {
+    "pass": 2,
+    "n": 62,
+    "rate": 0.0323,
+    "wilson95": [
+     0.0089,
+     0.1102
+    ]
+   },
+   "1000–1999 (TriviaQA)": {
+    "pass": 7,
+    "n": 54,
+    "rate": 0.1296,
+    "wilson95": [
+     0.0642,
+     0.2442
+    ]
+   },
+   "2000–2999 (NQ)": {
+    "pass": 11,
+    "n": 68,
+    "rate": 0.1618,
+    "wilson95": [
+     0.0928,
+     0.2669
+    ]
+   }
+  },
+  "auto_clean_vs_manual": {
+   "auto_clean_and_PASS": 20,
+   "auto_clean_but_FAIL": 115,
+   "not_auto_clean_but_PASS": 0,
+   "not_auto_clean_and_FAIL": 49
+  }
+ },
+ "full_manifest_check": {
+  "provided": true,
+  "path": "data/candidates_all.jsonl",
+  "sha256": "abfe83cf666cc03beb3fccf3c1b84948fb4d9f6dbfcbd349f23e0f99609cd017",
+  "n_rows": 3000,
+  "duplicate_question_ids": 0,
+  "duplicate_source_index": 0,
+  "missing_source_index": [],
+  "schema_same_as_pilot": true,
+  "extra_or_missing_keys": [],
+  "field_mismatches": 0,
+  "mismatch_examples": []
+ }
+}
