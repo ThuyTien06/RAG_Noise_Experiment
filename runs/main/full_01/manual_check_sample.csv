@@ -1,0 +1,11 @@
+question_id,condition_id,references,raw_output,normalized_answer,em,f1,manual_em,manual_f1,note
+raat_test_0650,F-I,"[""Serbia""]",Serbia,serbia,1.0,1.0,,,
+raat_test_1541,N-I,"[""Pep.si"", ""Pepsey"", ""Pepsi Convoy"", ""Pepsi Lime"", ""Pepsi: summer Mix"", ""Pepsi Si"", ""Brad's drink"", ""Cherry Pepsi"", ""Pepsi Sí"", ""Pepsi edge"", ""Joy of Cola"", ""Pepsi Summer mix"", ""Pepsi tarik"", ""Pepsi cino"", ""Pepsi Holiday Spice"", ""Pepsi Perfect"", ""PepsiCola"", ""Pepsi: Summer mix"", ""Pepsi: summer mix"", ""Pepsi Gold"", ""Pepsi Samba"", ""Pepsi Vanilla"", ""Pepsi Avantage"", ""Vanilla Pepsi"", ""Pepsi cola"", ""Pepsi Tarik"", ""Pepsi (Summer Mix)"", ""Pepsi"", ""Mandarin Orange Slice"", ""Pepsi advantage"", ""Pepsi (summer mix)"", ""Wildcherrypepsi"", ""Cokesi"", ""Pepsi-Cola"", ""Pepsi Fire"", ""Pepsi EDGE"", ""Pepsi Cola"", ""Pepsiman"", ""Pepsi avantage"", ""Pepsi AM"", ""Pepsi: Summer Mix"", ""Diet Wild Cherry Pepsi"", ""Pepsi Man"", ""Pepsi-cola"", ""Pepsi Cappuccino"", ""Pepsi summer Mix"", ""Pepsi Ice"", ""Pepsi lime"", ""Peppsey"", ""Diet Cherry Pepsi"", ""Pepsi Edge"", ""Pepsi summer mix"", ""Brad's Drink"", ""Pepsi B"", ""Pepsi Summer Mix"", ""Pepsi Limited Edition Summer Mix"", ""Pepsi X"", ""PEPSI"", ""Brads drink"", ""Homemade Pepsi"", ""Diet Pepsi Vanilla"", ""Pepsi (Summer mix)""]",Pepsi,pepsi,1.0,1.0,,,
+raat_test_2888,N-R,"[""Jurassic World ( 2015 )"", ""2015"", ""2018"", ""1997"", ""Jurassic Park ( 1993 )"", ""2001"", ""1993""]","June 11, 1993",june 11 1993,0.0,0.5,,,
+raat_test_0871,N-C,"[""Ewan McGregor""]",Ewan McGregor,ewan mcgregor,1.0,1.0,,,
+raat_test_0834,N-I,"[""New York Jets""]",The text does not provide information about Plaxico Burress playing for any team in 2011.,text does not provide information about plaxico burress playing for any team in 2011,0.0,0.0,,,
+raat_test_2863,R-C,"[""James Chadwick""]",Ernest Rutherford,ernest rutherford,0.0,0.0,,,
+raat_test_2973,N-I,"[""Tommy Shaw""]",Tommy Shaw,tommy shaw,1.0,1.0,,,
+raat_test_0297,B1,"[""Barbadian dollar""]",Barbadian dollar,barbadian dollar,1.0,1.0,,,
+raat_test_2645,F-I,"[""1989""]",2013,2013,0.0,0.0,,,
+raat_test_0121,B0,"[""England""]","Worstead, England",worstead england,0.0,0.6666666666666666,,,
