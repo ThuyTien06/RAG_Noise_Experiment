@@ -1,0 +1,112 @@
+{
+ "n_read": 137,
+ "pass_agreement_137": [
+  1.0,
+  1.0
+ ],
+ "pass_annotator1": 20,
+ "pass_annotator2": 20,
+ "note": "Nhãn người 1 cho vòng 1 là nhãn SAU thống nhất (data_validation.csv); kappa vòng 1 trước thống nhất xem agreement_round1.json (PASS 0,65).",
+ "flag_fail_rates_137": {
+  "gold_ok": {
+   "annotator1_fail": 36,
+   "annotator2_fail": 42,
+   "both_fail": 35,
+   "either_fail": 43,
+   "range_rate": [
+    0.2555,
+    0.3139
+   ],
+   "wilson95_both": [
+    0.1898,
+    0.3345
+   ],
+   "wilson95_either": [
+    0.2421,
+    0.3958
+   ],
+   "agreement_137": 0.942,
+   "kappa_137": 0.857
+  },
+  "answers_ok": {
+   "annotator1_fail": 46,
+   "annotator2_fail": 58,
+   "both_fail": 43,
+   "either_fail": 61,
+   "range_rate": [
+    0.3139,
+    0.4453
+   ],
+   "wilson95_both": [
+    0.2421,
+    0.3958
+   ],
+   "wilson95_either": [
+    0.3647,
+    0.5288
+   ],
+   "agreement_137": 0.869,
+   "kappa_137": 0.723
+  },
+  "relevant_ok": {
+   "annotator1_fail": 34,
+   "annotator2_fail": 49,
+   "both_fail": 33,
+   "either_fail": 50,
+   "range_rate": [
+    0.2409,
+    0.365
+   ],
+   "wilson95_both": [
+    0.177,
+    0.3189
+   ],
+   "wilson95_either": [
+    0.2891,
+    0.4482
+   ],
+   "agreement_137": 0.876,
+   "kappa_137": 0.71
+  },
+  "irrelevant_ok": {
+   "annotator1_fail": 0,
+   "annotator2_fail": 0,
+   "both_fail": 0,
+   "either_fail": 0,
+   "range_rate": [
+    0.0,
+    0.0
+   ],
+   "wilson95_both": [
+    0.0,
+    0.0273
+   ],
+   "wilson95_either": [
+    0.0,
+    0.0273
+   ],
+   "agreement_137": 1.0,
+   "kappa_137": null
+  },
+  "counterfactual_ok": {
+   "annotator1_fail": 38,
+   "annotator2_fail": 80,
+   "both_fail": 37,
+   "either_fail": 81,
+   "range_rate": [
+    0.2701,
+    0.5912
+   ],
+   "wilson95_both": [
+    0.2027,
+    0.3499
+   ],
+   "wilson95_either": [
+    0.5075,
+    0.67
+   ],
+   "agreement_137": 0.679,
+   "kappa_137": 0.402
+  }
+ }
+}
