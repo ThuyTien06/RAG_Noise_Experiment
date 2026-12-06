@@ -3,10 +3,10 @@
   "phase": "main",
   "manifest_path": "data/candidates_all.jsonl",
   "manifest_sha256": "abfe83cf666cc03beb3fccf3c1b84948fb4d9f6dbfcbd349f23e0f99609cd017",
-  "n_questions": 400,
+  "n_questions": 3000,
   "shard": [
     0,
-    400
+    null
   ],
   "conditions": [
     "B0",
@@ -42,5 +42,5 @@
   "random_control": "index 0/1 theo sha256(seed|question_id|keep), dùng chung 3 loại noise",
   "order_rule": "gold_first theo sha256(seed|question_id|order), dùng chung 3 loại noise",
   "dry_run": false,
-  "date": "2026-12-06T11:24:47"
+  "date": "2026-12-06T14:00:54"
 }
