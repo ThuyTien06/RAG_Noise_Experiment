@@ -1,0 +1,22 @@
+{
+  "manifest_file": "candidates_all.jsonl",
+  "total_records": 3000,
+  "unique_question_ids": 3000,
+  "unique_source_indices": 3000,
+  "missing_required_fields": 0,
+  "empty_questions": 0,
+  "empty_answers": 0,
+  "empty_context_text": 0,
+  "pilot_records": 20,
+  "source_index_min": 0,
+  "source_index_max": 2999,
+  "manifest_sha256": "66a95d10401afe790819444f93dda1ae01d6034f0d8e820504b508c171d3d658",
+  "source_alignment_mismatches": {
+    "question": 0,
+    "answers": 0,
+    "golden": 0,
+    "relevant": 0,
+    "irrelevant": 0,
+    "counterfactual": 0
+  }
+}
