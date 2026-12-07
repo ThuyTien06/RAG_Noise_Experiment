@@ -1,0 +1,156 @@
+{
+ "n_labelled_by_human": 45,
+ "calibration_rows_excluded": 5,
+ "flags": {
+  "gold_ok": {
+   "human_fail": 12,
+   "human_fail_rate": 0.2667,
+   "wilson95": [
+    0.1596,
+    0.4104
+   ],
+   "human_vs_claude1": {
+    "n": 45,
+    "agreement": 0.756,
+    "kappa": 0.448
+   },
+   "human_vs_claude2": {
+    "n": 45,
+    "agreement": 0.756,
+    "kappa": 0.473
+   },
+   "claude1_vs_claude2": {
+    "n": 45,
+    "agreement": 0.956,
+    "kappa": 0.908
+   },
+   "claude_disagreements": 2,
+   "human_sides_with_claude2": 1
+  },
+  "answers_ok": {
+   "human_fail": 5,
+   "human_fail_rate": 0.1111,
+   "wilson95": [
+    0.0484,
+    0.235
+   ],
+   "human_vs_claude1": {
+    "n": 45,
+    "agreement": 0.711,
+    "kappa": 0.255
+   },
+   "human_vs_claude2": {
+    "n": 45,
+    "agreement": 0.644,
+    "kappa": 0.25
+   },
+   "claude1_vs_claude2": {
+    "n": 45,
+    "agreement": 0.889,
+    "kappa": 0.773
+   },
+   "claude_disagreements": 5,
+   "human_sides_with_claude2": 1
+  },
+  "relevant_ok": {
+   "human_fail": 24,
+   "human_fail_rate": 0.5333,
+   "wilson95": [
+    0.3908,
+    0.6707
+   ],
+   "human_vs_claude1": {
+    "n": 45,
+    "agreement": 0.689,
+    "kappa": 0.397
+   },
+   "human_vs_claude2": {
+    "n": 45,
+    "agreement": 0.8,
+    "kappa": 0.604
+   },
+   "claude1_vs_claude2": {
+    "n": 45,
+    "agreement": 0.844,
+    "kappa": 0.665
+   },
+   "claude_disagreements": 7,
+   "human_sides_with_claude2": 6
+  },
+  "irrelevant_ok": {
+   "human_fail": 0,
+   "human_fail_rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0787
+   ],
+   "human_vs_claude1": {
+    "n": 45,
+    "agreement": 1.0,
+    "kappa": null
+   },
+   "human_vs_claude2": {
+    "n": 45,
+    "agreement": 1.0,
+    "kappa": null
+   },
+   "claude1_vs_claude2": {
+    "n": 45,
+    "agreement": 1.0,
+    "kappa": null
+   },
+   "claude_disagreements": 0,
+   "human_sides_with_claude2": 0
+  },
+  "counterfactual_ok": {
+   "human_fail": 7,
+   "human_fail_rate": 0.1556,
+   "wilson95": [
+    0.0775,
+    0.2878
+   ],
+   "human_vs_claude1": {
+    "n": 45,
+    "agreement": 0.689,
+    "kappa": 0.04
+   },
+   "human_vs_claude2": {
+    "n": 45,
+    "agreement": 0.511,
+    "kappa": 0.092
+   },
+   "claude1_vs_claude2": {
+    "n": 45,
+    "agreement": 0.644,
+    "kappa": 0.327
+   },
+   "claude_disagreements": 16,
+   "human_sides_with_claude2": 4
+  },
+  "PASS": {
+   "human_fail": 35,
+   "human_fail_rate": 0.7778,
+   "wilson95": [
+    0.6373,
+    0.8746
+   ],
+   "human_vs_claude1": {
+    "n": 45,
+    "agreement": 0.756,
+    "kappa": 0.057
+   },
+   "human_vs_claude2": {
+    "n": 45,
+    "agreement": 0.756,
+    "kappa": 0.057
+   },
+   "claude1_vs_claude2": {
+    "n": 45,
+    "agreement": 1.0,
+    "kappa": 1.0
+   },
+   "claude_disagreements": 0,
+   "human_sides_with_claude2": 0
+  }
+ }
+}
